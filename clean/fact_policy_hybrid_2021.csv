@@ -1,0 +1,1513 @@
+respondent_key,policy_updated,worked_hybrid_6m,hybrid_freq_actual,hybrid_freq_preferred,employer_requires_attendance,required_attendance_pct,most_supportive_of_remote,would_consider_pay_cut_for_remote,max_pay_cut_pct,hybrid_freq_actual_mid,hybrid_freq_preferred_mid,required_attendance_pct_mid,hybrid_pref_minus_actual_pts
+2021-1,Yes,Yes,50% - About half of my time,80%,Yes,40%,They are about the same,No,,50.0,80.0,40.0,30.0
+2021-2,No,Yes,10%,Less than 10% of my time,Yes,100% - All of my time,They are about the same,No,,10.0,5.0,100.0,-5.0
+2021-3,Yes,No,,,Yes,20%,Senior leadership,Yes,10.0,,,20.0,
+2021-4,Yes,Yes,40%,40%,Yes,50% - About half of my time,They are about the same,No,,40.0,40.0,50.0,0.0
+2021-5,No,No,,,No,,My direct manger(s),No,,,,,
+2021-6,Yes,Yes,70%,20%,No,,Senior leadership,No,,70.0,20.0,,-50.0
+2021-7,Yes,No,,,Yes,20%,They are about the same,No,,,,20.0,
+2021-8,No,No,,,No,,They are about the same,No,,,,,
+2021-9,No,No,,,Unsure,,Senior leadership,Yes,10.0,,,,
+2021-10,Yes,Yes,Less than 10% of my time,Less than 10% of my time,Unsure,,My direct manger(s),No,,5.0,5.0,,0.0
+2021-11,Yes,Yes,90%,100% - All of my time,No,,They are about the same,No,,90.0,100.0,,10.0
+2021-12,Yes,Yes,10%,10%,Yes,80%,They are about the same,No,,10.0,10.0,80.0,0.0
+2021-13,No,Yes,50% - About half of my time,50% - About half of my time,No,,Senior leadership,No,,50.0,50.0,,0.0
+2021-14,Yes,No,,,Yes,50% - About half of my time,They are about the same,No,,,,50.0,
+2021-15,Yes,No,,,No,,Senior leadership,No,,,,,
+2021-16,No,Yes,30%,40%,Yes,100% - All of my time,They are about the same,No,,30.0,40.0,100.0,10.0
+2021-17,No,Yes,20%,20%,Yes,30%,My direct manger(s),No,,20.0,20.0,30.0,0.0
+2021-18,Yes,Yes,10%,10%,Yes,10%,Senior leadership,Yes,10.0,10.0,10.0,10.0,0.0
+2021-19,Yes,Yes,30%,30%,Yes,60%,They are about the same,Yes,10.0,30.0,30.0,60.0,0.0
+2021-20,Yes,No,,,Yes,20%,They are about the same,No,,,,20.0,
+2021-21,No,Yes,30%,20%,Yes,10%,Senior leadership,Yes,5.0,30.0,20.0,10.0,-10.0
+2021-22,No,Yes,30%,30%,No,,Senior leadership,No,,30.0,30.0,,0.0
+2021-23,Yes,Yes,50% - About half of my time,50% - About half of my time,No,,My direct manger(s),Yes,10.0,50.0,50.0,,0.0
+2021-24,Yes,No,,,No,,My direct manger(s),Yes,20.0,,,,
+2021-25,Yes,Yes,100% - All of my time,100% - All of my time,No,,My direct manger(s),Yes,5.0,100.0,100.0,,0.0
+2021-26,No,No,,,No,,They are about the same,No,,,,,
+2021-27,No,No,,,Yes,50% - About half of my time,They are about the same,No,,,,50.0,
+2021-28,Yes,Yes,10%,20%,Yes,80%,Senior leadership,Yes,16.0,10.0,20.0,80.0,10.0
+2021-29,No,No,,,Unsure,,They are about the same,Yes,75.0,,,,
+2021-30,Yes,No,,,No,,Senior leadership,Yes,5.0,,,,
+2021-31,No,Yes,30%,50% - About half of my time,Unsure,,My direct manger(s),No,,30.0,50.0,,20.0
+2021-32,Yes,No,,,No,,They are about the same,No,,,,,
+2021-33,No,Yes,50% - About half of my time,50% - About half of my time,Yes,30%,Senior leadership,Yes,20.0,50.0,50.0,30.0,0.0
+2021-34,Yes,No,,,No,,They are about the same,No,,,,,
+2021-35,No,Yes,20%,20%,Yes,80%,They are about the same,No,,20.0,20.0,80.0,0.0
+2021-36,Yes,No,,,Yes,90%,My direct manger(s),No,,,,90.0,
+2021-37,No,Yes,60%,60%,Yes,80%,My direct manger(s),No,,60.0,60.0,80.0,0.0
+2021-38,Yes,Yes,50% - About half of my time,70%,Yes,30%,They are about the same,No,,50.0,70.0,30.0,20.0
+2021-39,No,No,,,No,,They are about the same,No,,,,,
+2021-40,No,No,,,No,,Senior leadership,Yes,100.0,,,,
+2021-41,Yes,Yes,Less than 10% of my time,Less than 10% of my time,No,,Senior leadership,No,,5.0,5.0,,0.0
+2021-42,Yes,Yes,20%,20%,No,,They are about the same,No,,20.0,20.0,,0.0
+2021-43,Yes,No,,,Yes,90%,My direct manger(s),No,,,,90.0,
+2021-44,No,Yes,50% - About half of my time,50% - About half of my time,Yes,50% - About half of my time,My direct manger(s),No,,50.0,50.0,50.0,0.0
+2021-45,Yes,Yes,40%,10%,Unsure,,They are about the same,No,,40.0,10.0,,-30.0
+2021-46,No,No,,,Yes,50% - About half of my time,They are about the same,No,,,,50.0,
+2021-47,No,Yes,90%,80%,No,,They are about the same,No,,90.0,80.0,,-10.0
+2021-48,Yes,Yes,30%,30%,Yes,20%,My direct manger(s),No,,30.0,30.0,20.0,0.0
+2021-49,No,Yes,Less than 10% of my time,Less than 10% of my time,No,,My direct manger(s),No,,5.0,5.0,,0.0
+2021-50,No,Yes,20%,60%,No,,They are about the same,No,,20.0,60.0,,40.0
+2021-51,Yes,Yes,40%,50% - About half of my time,Yes,50% - About half of my time,They are about the same,No,,40.0,50.0,50.0,10.0
+2021-52,No,No,,,No,,My direct manger(s),No,,,,,
+2021-53,Yes,Yes,80%,80%,Yes,20%,They are about the same,No,,80.0,80.0,20.0,0.0
+2021-54,No,No,,,No,,They are about the same,Yes,20.0,,,,
+2021-55,Yes,Yes,20%,20%,Yes,30%,Senior leadership,Yes,60.0,20.0,20.0,30.0,0.0
+2021-56,Yes,No,,,No,,They are about the same,No,,,,,
+2021-57,Yes,Yes,80%,90%,Yes,80%,Senior leadership,Yes,80.0,80.0,90.0,80.0,10.0
+2021-58,Yes,Yes,60%,70%,Yes,70%,My direct manger(s),No,,60.0,70.0,70.0,10.0
+2021-59,Yes,Yes,70%,30%,Yes,30%,My direct manger(s),No,,70.0,30.0,30.0,-40.0
+2021-60,Yes,Yes,80%,80%,Yes,20%,They are about the same,No,,80.0,80.0,20.0,0.0
+2021-61,Yes,Yes,50% - About half of my time,20%,No,,They are about the same,No,,50.0,20.0,,-30.0
+2021-62,Yes,Yes,10%,Less than 10% of my time,No,,They are about the same,No,,10.0,5.0,,-5.0
+2021-63,No,Yes,100% - All of my time,100% - All of my time,Yes,100% - All of my time,They are about the same,Yes,1.0,100.0,100.0,100.0,0.0
+2021-64,No,No,,,No,,Senior leadership,No,,,,,
+2021-65,Yes,Yes,10%,10%,Yes,10%,They are about the same,No,,10.0,10.0,10.0,0.0
+2021-66,Yes,Yes,20%,50% - About half of my time,No,,They are about the same,Yes,10.0,20.0,50.0,,30.0
+2021-67,No,Yes,40%,90%,Yes,20%,They are about the same,No,,40.0,90.0,20.0,50.0
+2021-68,Yes,Yes,50% - About half of my time,50% - About half of my time,Yes,60%,They are about the same,No,,50.0,50.0,60.0,0.0
+2021-69,Yes,No,,,No,,My direct manger(s),Yes,5.0,,,,
+2021-70,Yes,No,,,Unsure,,They are about the same,No,,,,,
+2021-71,No,No,,,Yes,20%,They are about the same,No,,,,20.0,
+2021-72,No,No,,,Yes,100% - All of my time,They are about the same,No,,,,100.0,
+2021-73,Yes,No,,,Yes,20%,My direct manger(s),Yes,50.0,,,20.0,
+2021-74,Yes,Yes,60%,60%,Yes,40%,They are about the same,Yes,5.0,60.0,60.0,40.0,0.0
+2021-75,Yes,Yes,30%,70%,Yes,100% - All of my time,My direct manger(s),No,,30.0,70.0,100.0,40.0
+2021-76,Yes,Yes,100% - All of my time,100% - All of my time,No,,My direct manger(s),No,,100.0,100.0,,0.0
+2021-77,Yes,Yes,Less than 10% of my time,Less than 10% of my time,No,,My direct manger(s),No,,5.0,5.0,,0.0
+2021-78,No,No,,,No,,They are about the same,No,,,,,
+2021-79,Yes,Yes,100% - All of my time,100% - All of my time,No,,My direct manger(s),No,,100.0,100.0,,0.0
+2021-80,Yes,No,,,Yes,Less than 10% of my time,They are about the same,No,,,,5.0,
+2021-81,No,Yes,70%,60%,No,,They are about the same,No,,70.0,60.0,,-10.0
+2021-82,No,No,,,Unsure,,They are about the same,No,,,,,
+2021-83,Yes,Yes,Less than 10% of my time,Less than 10% of my time,No,,They are about the same,No,,5.0,5.0,,0.0
+2021-84,No,Yes,30%,30%,No,,They are about the same,Yes,10.0,30.0,30.0,,0.0
+2021-85,No,Yes,30%,20%,No,,Senior leadership,Yes,15.0,30.0,20.0,,-10.0
+2021-86,Yes,Yes,Less than 10% of my time,40%,Yes,100% - All of my time,They are about the same,No,,5.0,40.0,100.0,35.0
+2021-87,Yes,Yes,50% - About half of my time,50% - About half of my time,Unsure,,Senior leadership,Yes,4.0,50.0,50.0,,0.0
+2021-88,No,No,,,Unsure,,They are about the same,Yes,10.0,,,,
+2021-89,Yes,No,,,No,,Senior leadership,No,,,,,
+2021-90,Yes,No,,,No,,They are about the same,No,,,,,
+2021-91,No,No,,,Yes,100% - All of my time,They are about the same,No,,,,100.0,
+2021-92,Yes,Yes,50% - About half of my time,30%,No,,My direct manger(s),Yes,10.0,50.0,30.0,,-20.0
+2021-93,Yes,Yes,40%,40%,Yes,60%,They are about the same,No,,40.0,40.0,60.0,0.0
+2021-94,Yes,Yes,70%,70%,Yes,70%,My direct manger(s),Yes,80.0,70.0,70.0,70.0,0.0
+2021-95,No,Yes,100% - All of my time,80%,No,,Senior leadership,No,,100.0,80.0,,-20.0
+2021-96,Yes,Yes,Less than 10% of my time,10%,Yes,40%,Senior leadership,No,,5.0,10.0,40.0,5.0
+2021-97,Yes,Yes,30%,Less than 10% of my time,Yes,40%,My direct manger(s),No,,30.0,5.0,40.0,-25.0
+2021-98,Yes,Yes,Less than 10% of my time,Less than 10% of my time,Yes,20%,Senior leadership,Yes,5.0,5.0,5.0,20.0,0.0
+2021-99,Yes,Yes,60%,60%,Yes,70%,Senior leadership,No,,60.0,60.0,70.0,0.0
+2021-100,Yes,Yes,30%,30%,Yes,20%,My direct manger(s),No,,30.0,30.0,20.0,0.0
+2021-101,No,Yes,70%,70%,Unsure,,They are about the same,No,,70.0,70.0,,0.0
+2021-102,Yes,Yes,50% - About half of my time,30%,No,,Senior leadership,Yes,20.0,50.0,30.0,,-20.0
+2021-103,Yes,No,,,No,,They are about the same,Yes,15.0,,,,
+2021-104,Yes,No,,,Yes,40%,Senior leadership,Yes,10.0,,,40.0,
+2021-105,Yes,No,,,Unsure,,They are about the same,Yes,10.0,,,,
+2021-106,Yes,Yes,Less than 10% of my time,30%,Yes,10%,Senior leadership,Yes,34.0,5.0,30.0,10.0,25.0
+2021-107,Yes,Yes,20%,20%,Yes,50% - About half of my time,Senior leadership,Yes,80.0,20.0,20.0,50.0,0.0
+2021-108,No,No,,,No,,My direct manger(s),No,,,,,
+2021-109,Yes,Yes,10%,10%,Yes,10%,They are about the same,No,,10.0,10.0,10.0,0.0
+2021-110,Yes,No,,,No,,My direct manger(s),No,,,,,
+2021-111,Yes,Yes,40%,40%,Yes,40%,Senior leadership,No,,40.0,40.0,40.0,0.0
+2021-112,Yes,Yes,80%,50% - About half of my time,Yes,40%,Senior leadership,No,,80.0,50.0,40.0,-30.0
+2021-113,No,No,,,No,,My direct manger(s),No,,,,,
+2021-114,Yes,No,,,Unsure,,They are about the same,No,,,,,
+2021-115,No,No,,,No,,My direct manger(s),No,,,,,
+2021-116,Yes,Yes,50% - About half of my time,40%,Yes,50% - About half of my time,Senior leadership,Yes,40.0,50.0,40.0,50.0,-10.0
+2021-117,Yes,Yes,20%,20%,No,,Senior leadership,No,,20.0,20.0,,0.0
+2021-118,Yes,Yes,100% - All of my time,100% - All of my time,No,,My direct manger(s),No,,100.0,100.0,,0.0
+2021-119,Yes,Yes,50% - About half of my time,60%,Yes,20%,My direct manger(s),Yes,60.0,50.0,60.0,20.0,10.0
+2021-120,Yes,No,,,No,,My direct manger(s),Yes,10.0,,,,
+2021-121,Yes,Yes,Less than 10% of my time,Less than 10% of my time,Yes,20%,They are about the same,No,,5.0,5.0,20.0,0.0
+2021-122,Yes,No,,,No,,My direct manger(s),Yes,10.0,,,,
+2021-123,Yes,Yes,60%,80%,Yes,40%,My direct manger(s),No,,60.0,80.0,40.0,20.0
+2021-124,Yes,Yes,50% - About half of my time,50% - About half of my time,Yes,50% - About half of my time,My direct manger(s),Yes,10.0,50.0,50.0,50.0,0.0
+2021-125,Yes,Yes,10%,10%,Yes,10%,My direct manger(s),No,,10.0,10.0,10.0,0.0
+2021-126,Yes,Yes,50% - About half of my time,50% - About half of my time,Yes,50% - About half of my time,My direct manger(s),No,,50.0,50.0,50.0,0.0
+2021-127,Yes,No,,,Yes,60%,They are about the same,Yes,10.0,,,60.0,
+2021-128,Yes,Yes,10%,10%,Yes,90%,They are about the same,No,,10.0,10.0,90.0,0.0
+2021-129,Yes,Yes,40%,50% - About half of my time,Yes,60%,Senior leadership,Yes,40.0,40.0,50.0,60.0,10.0
+2021-130,Yes,Yes,50% - About half of my time,50% - About half of my time,Yes,50% - About half of my time,They are about the same,Yes,10.0,50.0,50.0,50.0,0.0
+2021-131,Yes,Yes,20%,60%,Unsure,,They are about the same,No,,20.0,60.0,,40.0
+2021-132,Yes,No,,,No,,Senior leadership,No,,,,,
+2021-133,No,No,,,Unsure,,My direct manger(s),No,,,,,
+2021-134,Yes,Yes,10%,50% - About half of my time,Yes,100% - All of my time,My direct manger(s),Yes,10.0,10.0,50.0,100.0,40.0
+2021-135,Yes,No,,,No,,My direct manger(s),No,,,,,
+2021-136,Yes,No,,,Yes,100% - All of my time,They are about the same,No,,,,100.0,
+2021-137,Yes,Yes,40%,60%,Yes,60%,My direct manger(s),Yes,40.0,40.0,60.0,60.0,20.0
+2021-138,No,Yes,Less than 10% of my time,Less than 10% of my time,Unsure,,They are about the same,No,,5.0,5.0,,0.0
+2021-139,No,No,,,Unsure,,They are about the same,No,,,,,
+2021-140,Yes,Yes,30%,50% - About half of my time,Yes,10%,My direct manger(s),No,,30.0,50.0,10.0,20.0
+2021-141,Yes,Yes,60%,80%,No,,Senior leadership,Yes,20.0,60.0,80.0,,20.0
+2021-142,Yes,No,,,No,,My direct manger(s),No,,,,,
+2021-143,Yes,No,,,No,,They are about the same,Yes,5.0,,,,
+2021-144,Yes,Yes,Less than 10% of my time,Less than 10% of my time,Yes,100% - All of my time,They are about the same,No,,5.0,5.0,100.0,0.0
+2021-145,No,Yes,40%,100% - All of my time,No,,They are about the same,No,,40.0,100.0,,60.0
+2021-146,Yes,Yes,50% - About half of my time,50% - About half of my time,Unsure,,Senior leadership,No,,50.0,50.0,,0.0
+2021-147,No,No,,,Unsure,,They are about the same,Yes,10.0,,,,
+2021-148,No,No,,,Unsure,,They are about the same,No,,,,,
+2021-149,Yes,Yes,50% - About half of my time,50% - About half of my time,Unsure,,They are about the same,No,,50.0,50.0,,0.0
+2021-150,Yes,Yes,10%,Less than 10% of my time,Yes,40%,They are about the same,Yes,10.0,10.0,5.0,40.0,-5.0
+2021-151,Yes,Yes,70%,100% - All of my time,Yes,40%,My direct manger(s),No,,70.0,100.0,40.0,30.0
+2021-152,Yes,No,,,No,,They are about the same,No,,,,,
+2021-153,Yes,No,,,Yes,20%,They are about the same,Yes,10.0,,,20.0,
+2021-154,Yes,Yes,30%,30%,Yes,30%,My direct manger(s),Yes,60.0,30.0,30.0,30.0,0.0
+2021-155,No,No,,,Yes,80%,They are about the same,No,,,,80.0,
+2021-156,Yes,Yes,30%,10%,Yes,10%,My direct manger(s),Yes,10.0,30.0,10.0,10.0,-20.0
+2021-157,Yes,Yes,40%,50% - About half of my time,Yes,30%,My direct manger(s),Yes,60.0,40.0,50.0,30.0,10.0
+2021-158,No,Yes,Less than 10% of my time,Less than 10% of my time,Unsure,,My direct manger(s),No,,5.0,5.0,,0.0
+2021-159,Yes,No,,,Yes,50% - About half of my time,Senior leadership,No,,,,50.0,
+2021-160,Yes,Yes,50% - About half of my time,40%,Yes,40%,They are about the same,No,,50.0,40.0,40.0,-10.0
+2021-161,Yes,Yes,60%,50% - About half of my time,Yes,50% - About half of my time,My direct manger(s),No,,60.0,50.0,50.0,-10.0
+2021-162,Yes,No,,,Yes,80%,My direct manger(s),No,,,,80.0,
+2021-163,Yes,Yes,10%,Less than 10% of my time,Yes,Less than 10% of my time,My direct manger(s),Yes,10.0,10.0,5.0,5.0,-5.0
+2021-164,Yes,No,,,No,,My direct manger(s),No,,,,,
+2021-165,Yes,No,,,No,,They are about the same,No,,,,,
+2021-166,Yes,Yes,70%,50% - About half of my time,No,,Senior leadership,No,,70.0,50.0,,-20.0
+2021-167,Yes,Yes,50% - About half of my time,50% - About half of my time,Yes,50% - About half of my time,Senior leadership,Yes,15.0,50.0,50.0,50.0,0.0
+2021-168,Yes,Yes,60%,60%,Unsure,,They are about the same,No,,60.0,60.0,,0.0
+2021-169,Yes,Yes,30%,30%,No,,My direct manger(s),Yes,5.0,30.0,30.0,,0.0
+2021-170,Yes,Yes,30%,40%,Yes,60%,They are about the same,No,,30.0,40.0,60.0,10.0
+2021-171,No,No,,,No,,My direct manger(s),No,,,,,
+2021-172,No,Yes,Less than 10% of my time,10%,Unsure,,They are about the same,No,,5.0,10.0,,5.0
+2021-173,No,No,,,Yes,100% - All of my time,They are about the same,Yes,10.0,,,100.0,
+2021-174,Yes,Yes,Less than 10% of my time,Less than 10% of my time,No,,Senior leadership,No,,5.0,5.0,,0.0
+2021-175,No,No,,,No,,They are about the same,Yes,10.0,,,,
+2021-176,Yes,No,,,Yes,100% - All of my time,Senior leadership,No,,,,100.0,
+2021-177,Yes,No,,,Yes,10%,They are about the same,No,,,,10.0,
+2021-178,Yes,Yes,20%,40%,No,,Senior leadership,No,,20.0,40.0,,20.0
+2021-179,Yes,Yes,100% - All of my time,100% - All of my time,Yes,20%,They are about the same,No,,100.0,100.0,20.0,0.0
+2021-180,Yes,No,,,Yes,50% - About half of my time,My direct manger(s),No,,,,50.0,
+2021-181,Yes,No,,,Yes,60%,They are about the same,Yes,5.0,,,60.0,
+2021-182,Yes,Yes,Less than 10% of my time,Less than 10% of my time,Yes,100% - All of my time,They are about the same,No,,5.0,5.0,100.0,0.0
+2021-183,No,Yes,90%,100% - All of my time,Yes,20%,They are about the same,No,,90.0,100.0,20.0,10.0
+2021-184,Yes,Yes,Less than 10% of my time,Less than 10% of my time,No,,Senior leadership,No,,5.0,5.0,,0.0
+2021-185,Yes,Yes,10%,Less than 10% of my time,No,,They are about the same,No,,10.0,5.0,,-5.0
+2021-186,Yes,Yes,40%,Less than 10% of my time,No,,They are about the same,No,,40.0,5.0,,-35.0
+2021-187,Yes,No,,,Unsure,,They are about the same,No,,,,,
+2021-188,Yes,No,,,No,,They are about the same,No,,,,,
+2021-189,No,Yes,Less than 10% of my time,Less than 10% of my time,No,,They are about the same,No,,5.0,5.0,,0.0
+2021-190,Yes,No,,,Yes,100% - All of my time,They are about the same,Yes,5.0,,,100.0,
+2021-191,Yes,Yes,30%,20%,Yes,40%,Senior leadership,Yes,50.0,30.0,20.0,40.0,-10.0
+2021-192,Yes,No,,,Yes,20%,They are about the same,No,,,,20.0,
+2021-193,Yes,Yes,Less than 10% of my time,50% - About half of my time,Yes,60%,My direct manger(s),No,,5.0,50.0,60.0,45.0
+2021-194,Yes,Yes,30%,50% - About half of my time,Yes,30%,Senior leadership,Yes,50.0,30.0,50.0,30.0,20.0
+2021-195,Yes,No,,,Unsure,,They are about the same,Yes,20.0,,,,
+2021-196,Yes,No,,,Yes,Less than 10% of my time,They are about the same,No,,,,5.0,
+2021-197,Yes,No,,,Yes,100% - All of my time,They are about the same,No,,,,100.0,
+2021-198,Yes,No,,,No,,They are about the same,Yes,15.0,,,,
+2021-199,Yes,Yes,Less than 10% of my time,Less than 10% of my time,Unsure,,They are about the same,No,,5.0,5.0,,0.0
+2021-200,No,Yes,20%,70%,No,,My direct manger(s),Yes,30.0,20.0,70.0,,50.0
+2021-201,Yes,No,,,Yes,20%,They are about the same,Yes,10.0,,,20.0,
+2021-202,Yes,No,,,No,,They are about the same,No,,,,,
+2021-203,No,No,,,No,,They are about the same,Yes,10.0,,,,
+2021-204,No,No,,,Yes,20%,They are about the same,Yes,5.0,,,20.0,
+2021-205,No,No,,,No,,They are about the same,No,,,,,
+2021-206,Yes,Yes,Less than 10% of my time,Less than 10% of my time,Unsure,,They are about the same,Yes,2.0,5.0,5.0,,0.0
+2021-207,Yes,No,,,No,,They are about the same,Yes,10.0,,,,
+2021-208,Yes,Yes,50% - About half of my time,50% - About half of my time,Yes,50% - About half of my time,Senior leadership,Yes,56.99999999999999,50.0,50.0,50.0,0.0
+2021-209,Yes,No,,,No,,My direct manger(s),No,,,,,
+2021-210,Yes,Yes,50% - About half of my time,10%,Yes,50% - About half of my time,Senior leadership,Yes,12.0,50.0,10.0,50.0,-40.0
+2021-211,No,No,,,Yes,50% - About half of my time,My direct manger(s),No,,,,50.0,
+2021-212,Yes,Yes,10%,10%,Yes,10%,My direct manger(s),No,,10.0,10.0,10.0,0.0
+2021-213,No,No,,,Yes,80%,They are about the same,Yes,10.0,,,80.0,
+2021-214,No,No,,,No,,Senior leadership,No,,,,,
+2021-215,No,Yes,20%,Less than 10% of my time,Yes,20%,They are about the same,No,,20.0,5.0,20.0,-15.0
+2021-216,Yes,Yes,20%,Less than 10% of my time,Yes,80%,Senior leadership,Yes,10.0,20.0,5.0,80.0,-15.0
+2021-217,Yes,No,,,No,,Senior leadership,No,,,,,
+2021-218,No,No,,,No,,My direct manger(s),No,,,,,
+2021-219,Yes,Yes,50% - About half of my time,50% - About half of my time,Yes,50% - About half of my time,They are about the same,Yes,10.0,50.0,50.0,50.0,0.0
+2021-220,No,Yes,50% - About half of my time,50% - About half of my time,No,,My direct manger(s),No,,50.0,50.0,,0.0
+2021-221,Yes,Yes,100% - All of my time,50% - About half of my time,Yes,80%,My direct manger(s),Yes,5.0,100.0,50.0,80.0,-50.0
+2021-222,No,Yes,20%,20%,No,,They are about the same,No,,20.0,20.0,,0.0
+2021-223,Yes,Yes,80%,100% - All of my time,Yes,60%,Senior leadership,No,,80.0,100.0,60.0,20.0
+2021-224,Yes,No,,,No,,They are about the same,No,,,,,
+2021-225,Yes,Yes,20%,10%,Yes,Less than 10% of my time,My direct manger(s),Yes,5.0,20.0,10.0,5.0,-10.0
+2021-226,Yes,No,,,Unsure,,They are about the same,No,,,,,
+2021-227,Yes,No,,,No,,They are about the same,No,,,,,
+2021-228,Yes,Yes,50% - About half of my time,50% - About half of my time,Yes,20%,They are about the same,Yes,10.0,50.0,50.0,20.0,0.0
+2021-229,Yes,Yes,90%,60%,Yes,40%,They are about the same,Yes,10.0,90.0,60.0,40.0,-30.0
+2021-230,No,Yes,50% - About half of my time,20%,Yes,50% - About half of my time,My direct manger(s),No,,50.0,20.0,50.0,-30.0
+2021-231,Yes,No,,,Yes,60%,They are about the same,No,,,,60.0,
+2021-232,No,No,,,No,,My direct manger(s),Yes,5.0,,,,
+2021-233,Yes,Yes,90%,90%,Unsure,,They are about the same,Yes,2.0,90.0,90.0,,0.0
+2021-234,Yes,No,,,Yes,40%,My direct manger(s),Yes,10.0,,,40.0,
+2021-235,Yes,Yes,30%,30%,Yes,20%,My direct manger(s),Yes,10.0,30.0,30.0,20.0,0.0
+2021-236,No,No,,,No,,They are about the same,Yes,60.0,,,,
+2021-237,Yes,Yes,60%,70%,Unsure,,They are about the same,No,,60.0,70.0,,10.0
+2021-238,No,No,,,No,,My direct manger(s),No,,,,,
+2021-239,Yes,No,,,Yes,20%,Senior leadership,Yes,28.000000000000004,,,20.0,
+2021-240,Yes,Yes,20%,10%,Yes,20%,Senior leadership,Yes,30.0,20.0,10.0,20.0,-10.0
+2021-241,Yes,Yes,40%,50% - About half of my time,Yes,40%,My direct manger(s),Yes,10.0,40.0,50.0,40.0,10.0
+2021-242,Yes,Yes,Less than 10% of my time,20%,No,,They are about the same,Yes,10.0,5.0,20.0,,15.0
+2021-243,Yes,Yes,30%,30%,Yes,30%,Senior leadership,Yes,10.0,30.0,30.0,30.0,0.0
+2021-244,No,No,,,No,,My direct manger(s),No,,,,,
+2021-245,Yes,Yes,60%,80%,No,,My direct manger(s),No,,60.0,80.0,,20.0
+2021-246,Yes,Yes,30%,30%,Yes,30%,Senior leadership,Yes,10.0,30.0,30.0,30.0,0.0
+2021-247,Yes,Yes,50% - About half of my time,50% - About half of my time,Yes,50% - About half of my time,They are about the same,No,,50.0,50.0,50.0,0.0
+2021-248,Yes,Yes,10%,10%,Unsure,,They are about the same,No,,10.0,10.0,,0.0
+2021-249,No,Yes,50% - About half of my time,100% - All of my time,Unsure,,They are about the same,Yes,2.0,50.0,100.0,,50.0
+2021-250,No,Yes,40%,40%,No,,They are about the same,No,,40.0,40.0,,0.0
+2021-251,Yes,No,,,Yes,50% - About half of my time,They are about the same,No,,,,50.0,
+2021-252,Yes,Yes,80%,100% - All of my time,Yes,50% - About half of my time,My direct manger(s),Yes,5.0,80.0,100.0,50.0,20.0
+2021-253,Yes,Yes,100% - All of my time,100% - All of my time,Yes,100% - All of my time,Senior leadership,Yes,99.0,100.0,100.0,100.0,0.0
+2021-254,Yes,Yes,Less than 10% of my time,Less than 10% of my time,Yes,60%,My direct manger(s),No,,5.0,5.0,60.0,0.0
+2021-255,No,No,,,No,,They are about the same,No,,,,,
+2021-256,Yes,Yes,80%,20%,No,,They are about the same,No,,80.0,20.0,,-60.0
+2021-257,Yes,No,,,Yes,50% - About half of my time,My direct manger(s),Yes,5.0,,,50.0,
+2021-258,No,No,,,No,,They are about the same,No,,,,,
+2021-259,Yes,Yes,50% - About half of my time,50% - About half of my time,No,,Senior leadership,No,,50.0,50.0,,0.0
+2021-260,No,Yes,50% - About half of my time,50% - About half of my time,Yes,50% - About half of my time,My direct manger(s),Yes,10.0,50.0,50.0,50.0,0.0
+2021-261,Yes,Yes,60%,60%,Unsure,,They are about the same,No,,60.0,60.0,,0.0
+2021-262,No,Yes,100% - All of my time,100% - All of my time,No,,They are about the same,No,,100.0,100.0,,0.0
+2021-263,Yes,No,,,No,,They are about the same,No,,,,,
+2021-264,Yes,No,,,Yes,10%,They are about the same,No,,,,10.0,
+2021-265,No,No,,,Yes,100% - All of my time,They are about the same,No,,,,100.0,
+2021-266,Yes,No,,,Yes,60%,They are about the same,No,,,,60.0,
+2021-267,No,Yes,10%,50% - About half of my time,Unsure,,They are about the same,Yes,50.0,10.0,50.0,,40.0
+2021-268,Yes,Yes,60%,80%,Yes,30%,My direct manger(s),No,,60.0,80.0,30.0,20.0
+2021-269,Yes,Yes,20%,50% - About half of my time,Unsure,,They are about the same,No,,20.0,50.0,,30.0
+2021-270,Yes,Yes,20%,10%,Yes,70%,They are about the same,Yes,5.0,20.0,10.0,70.0,-10.0
+2021-271,Yes,Yes,40%,10%,No,,Senior leadership,Yes,20.0,40.0,10.0,,-30.0
+2021-272,Yes,Yes,30%,30%,Unsure,,Senior leadership,Yes,55.00000000000001,30.0,30.0,,0.0
+2021-273,Yes,Yes,50% - About half of my time,40%,Yes,20%,They are about the same,No,,50.0,40.0,20.0,-10.0
+2021-274,Yes,Yes,20%,20%,No,,My direct manger(s),No,,20.0,20.0,,0.0
+2021-275,No,No,,,Yes,60%,They are about the same,Yes,10.0,,,60.0,
+2021-276,No,No,,,Unsure,,They are about the same,Yes,20.0,,,,
+2021-277,Yes,Yes,Less than 10% of my time,20%,No,,Senior leadership,No,,5.0,20.0,,15.0
+2021-278,No,Yes,70%,30%,No,,Senior leadership,No,,70.0,30.0,,-40.0
+2021-279,No,No,,,No,,Senior leadership,No,,,,,
+2021-280,Yes,No,,,Yes,100% - All of my time,They are about the same,No,,,,100.0,
+2021-281,Yes,Yes,40%,50% - About half of my time,Yes,40%,They are about the same,No,,40.0,50.0,40.0,10.0
+2021-282,Yes,Yes,Less than 10% of my time,Less than 10% of my time,No,,They are about the same,Yes,20.0,5.0,5.0,,0.0
+2021-283,Yes,Yes,Less than 10% of my time,Less than 10% of my time,No,,They are about the same,No,,5.0,5.0,,0.0
+2021-284,Yes,Yes,50% - About half of my time,50% - About half of my time,Yes,50% - About half of my time,They are about the same,No,,50.0,50.0,50.0,0.0
+2021-285,No,Yes,20%,Less than 10% of my time,Yes,50% - About half of my time,They are about the same,No,,20.0,5.0,50.0,-15.0
+2021-286,No,Yes,Less than 10% of my time,Less than 10% of my time,No,,My direct manger(s),No,,5.0,5.0,,0.0
+2021-287,No,Yes,Less than 10% of my time,30%,Yes,100% - All of my time,My direct manger(s),No,,5.0,30.0,100.0,25.0
+2021-288,Yes,No,,,No,,They are about the same,No,,,,,
+2021-289,Yes,Yes,10%,20%,No,,Senior leadership,No,,10.0,20.0,,10.0
+2021-290,No,Yes,40%,50% - About half of my time,No,,My direct manger(s),No,,40.0,50.0,,10.0
+2021-291,Yes,No,,,No,,They are about the same,Yes,2.0,,,,
+2021-292,No,No,,,Yes,40%,Senior leadership,No,,,,40.0,
+2021-293,No,Yes,90%,90%,Unsure,,They are about the same,No,,90.0,90.0,,0.0
+2021-294,Yes,No,,,Yes,40%,They are about the same,No,,,,40.0,
+2021-295,Yes,Yes,20%,20%,Yes,40%,They are about the same,No,,20.0,20.0,40.0,0.0
+2021-296,Yes,Yes,70%,50% - About half of my time,Yes,60%,They are about the same,No,,70.0,50.0,60.0,-20.0
+2021-297,No,No,,,No,,They are about the same,No,,,,,
+2021-298,Yes,No,,,No,,They are about the same,Yes,5.0,,,,
+2021-299,Yes,No,,,No,,My direct manger(s),No,,,,,
+2021-300,Yes,No,,,No,,Senior leadership,Yes,50.0,,,,
+2021-301,Yes,No,,,Yes,100% - All of my time,My direct manger(s),Yes,1.0,,,100.0,
+2021-302,No,No,,,Unsure,,They are about the same,No,,,,,
+2021-303,No,No,,,Yes,100% - All of my time,They are about the same,No,,,,100.0,
+2021-304,No,Yes,10%,30%,Unsure,,My direct manger(s),No,,10.0,30.0,,20.0
+2021-305,Yes,Yes,Less than 10% of my time,Less than 10% of my time,Yes,40%,They are about the same,No,,5.0,5.0,40.0,0.0
+2021-306,Yes,Yes,Less than 10% of my time,Less than 10% of my time,Yes,20%,They are about the same,No,,5.0,5.0,20.0,0.0
+2021-307,Yes,Yes,Less than 10% of my time,10%,No,,Senior leadership,Yes,15.0,5.0,10.0,,5.0
+2021-308,No,Yes,50% - About half of my time,50% - About half of my time,No,,They are about the same,No,,50.0,50.0,,0.0
+2021-309,Yes,Yes,50% - About half of my time,20%,No,,They are about the same,No,,50.0,20.0,,-30.0
+2021-310,Yes,Yes,100% - All of my time,100% - All of my time,Yes,100% - All of my time,Senior leadership,Yes,5.0,100.0,100.0,100.0,0.0
+2021-311,Yes,Yes,Less than 10% of my time,Less than 10% of my time,Yes,90%,They are about the same,Yes,10.0,5.0,5.0,90.0,0.0
+2021-312,No,Yes,10%,Less than 10% of my time,No,,They are about the same,No,,10.0,5.0,,-5.0
+2021-313,Yes,No,,,Yes,50% - About half of my time,Senior leadership,Yes,89.0,,,50.0,
+2021-314,Yes,No,,,Yes,100% - All of my time,They are about the same,No,,,,100.0,
+2021-315,Yes,Yes,80%,100% - All of my time,Yes,20%,Senior leadership,Yes,10.0,80.0,100.0,20.0,20.0
+2021-316,Yes,Yes,20%,10%,Yes,20%,Senior leadership,Yes,20.0,20.0,10.0,20.0,-10.0
+2021-317,Yes,Yes,60%,50% - About half of my time,Yes,Less than 10% of my time,They are about the same,No,,60.0,50.0,5.0,-10.0
+2021-318,No,Yes,60%,70%,Yes,60%,They are about the same,No,,60.0,70.0,60.0,10.0
+2021-319,Yes,Yes,30%,50% - About half of my time,No,,My direct manger(s),No,,30.0,50.0,,20.0
+2021-320,Yes,Yes,Less than 10% of my time,20%,Yes,80%,They are about the same,No,,5.0,20.0,80.0,15.0
+2021-321,Yes,Yes,20%,40%,No,,Senior leadership,Yes,10.0,20.0,40.0,,20.0
+2021-322,Yes,Yes,30%,40%,Yes,80%,Senior leadership,No,,30.0,40.0,80.0,10.0
+2021-323,Yes,Yes,60%,60%,Yes,40%,My direct manger(s),Yes,15.0,60.0,60.0,40.0,0.0
+2021-324,Yes,Yes,50% - About half of my time,50% - About half of my time,Yes,10%,Senior leadership,Yes,5.0,50.0,50.0,10.0,0.0
+2021-325,Yes,Yes,20%,20%,Yes,20%,Senior leadership,Yes,5.0,20.0,20.0,20.0,0.0
+2021-326,Yes,Yes,60%,70%,Yes,60%,Senior leadership,Yes,50.0,60.0,70.0,60.0,10.0
+2021-327,Yes,Yes,30%,40%,Yes,40%,Senior leadership,Yes,10.0,30.0,40.0,40.0,10.0
+2021-328,Yes,Yes,Less than 10% of my time,Less than 10% of my time,Yes,Less than 10% of my time,They are about the same,Yes,20.0,5.0,5.0,5.0,0.0
+2021-329,No,Yes,70%,50% - About half of my time,No,,They are about the same,Yes,10.0,70.0,50.0,,-20.0
+2021-330,Yes,Yes,10%,10%,Yes,10%,They are about the same,Yes,5.0,10.0,10.0,10.0,0.0
+2021-331,Yes,Yes,10%,10%,Yes,10%,Senior leadership,Yes,10.0,10.0,10.0,10.0,0.0
+2021-332,No,No,,,No,,They are about the same,Yes,1.0,,,,
+2021-333,Yes,Yes,Less than 10% of my time,30%,Yes,70%,Senior leadership,No,,5.0,30.0,70.0,25.0
+2021-334,Yes,Yes,30%,10%,Yes,10%,Senior leadership,Yes,20.0,30.0,10.0,10.0,-20.0
+2021-335,Yes,Yes,30%,80%,Yes,40%,Senior leadership,No,,30.0,80.0,40.0,50.0
+2021-336,No,Yes,20%,50% - About half of my time,No,,My direct manger(s),Yes,3.0,20.0,50.0,,30.0
+2021-337,Yes,No,,,Yes,100% - All of my time,They are about the same,No,,,,100.0,
+2021-338,Yes,No,,,Yes,60%,My direct manger(s),Yes,70.0,,,60.0,
+2021-339,Yes,No,,,Unsure,,They are about the same,No,,,,,
+2021-340,No,No,,,No,,They are about the same,No,,,,,
+2021-341,No,Yes,20%,20%,No,,My direct manger(s),No,,20.0,20.0,,0.0
+2021-342,No,No,,,No,,They are about the same,No,,,,,
+2021-343,Yes,No,,,Yes,60%,They are about the same,No,,,,60.0,
+2021-344,Yes,No,,,Yes,20%,They are about the same,No,,,,20.0,
+2021-345,No,Yes,80%,50% - About half of my time,No,,My direct manger(s),Yes,5.0,80.0,50.0,,-30.0
+2021-346,Yes,Yes,50% - About half of my time,50% - About half of my time,Yes,40%,They are about the same,Yes,5.0,50.0,50.0,40.0,0.0
+2021-347,Yes,Yes,30%,50% - About half of my time,No,,My direct manger(s),No,,30.0,50.0,,20.0
+2021-348,Yes,No,,,No,,They are about the same,No,,,,,
+2021-349,Yes,Yes,30%,50% - About half of my time,Unsure,,They are about the same,No,,30.0,50.0,,20.0
+2021-350,Yes,Yes,70%,90%,Yes,80%,My direct manger(s),Yes,10.0,70.0,90.0,80.0,20.0
+2021-351,No,No,,,No,,Senior leadership,No,,,,,
+2021-352,No,Yes,30%,30%,Yes,70%,They are about the same,No,,30.0,30.0,70.0,0.0
+2021-353,Yes,Yes,100% - All of my time,100% - All of my time,Yes,100% - All of my time,My direct manger(s),Yes,80.0,100.0,100.0,100.0,0.0
+2021-354,Yes,No,,,Yes,50% - About half of my time,They are about the same,No,,,,50.0,
+2021-355,Yes,Yes,100% - All of my time,100% - All of my time,Yes,100% - All of my time,My direct manger(s),Yes,99.0,100.0,100.0,100.0,0.0
+2021-356,Yes,Yes,20%,20%,Yes,20%,My direct manger(s),No,,20.0,20.0,20.0,0.0
+2021-357,Yes,Yes,20%,10%,Yes,20%,Senior leadership,Yes,33.0,20.0,10.0,20.0,-10.0
+2021-358,Yes,Yes,20%,50% - About half of my time,Yes,70%,My direct manger(s),No,,20.0,50.0,70.0,30.0
+2021-359,Yes,Yes,Less than 10% of my time,Less than 10% of my time,Yes,20%,They are about the same,No,,5.0,5.0,20.0,0.0
+2021-360,No,Yes,50% - About half of my time,Less than 10% of my time,Yes,100% - All of my time,My direct manger(s),No,,50.0,5.0,100.0,-45.0
+2021-361,No,Yes,10%,10%,Yes,10%,My direct manger(s),No,,10.0,10.0,10.0,0.0
+2021-362,Yes,Yes,60%,80%,Yes,20%,Senior leadership,Yes,50.0,60.0,80.0,20.0,20.0
+2021-363,Yes,Yes,20%,20%,Yes,50% - About half of my time,They are about the same,No,,20.0,20.0,50.0,0.0
+2021-364,Yes,Yes,90%,60%,Yes,50% - About half of my time,My direct manger(s),No,,90.0,60.0,50.0,-30.0
+2021-365,No,No,,,Yes,60%,They are about the same,No,,,,60.0,
+2021-366,Yes,No,,,No,,Senior leadership,Yes,90.0,,,,
+2021-367,Yes,Yes,50% - About half of my time,30%,No,,They are about the same,No,,50.0,30.0,,-20.0
+2021-368,No,No,,,No,,They are about the same,Yes,20.0,,,,
+2021-369,Yes,No,,,Yes,70%,My direct manger(s),No,,,,70.0,
+2021-370,No,Yes,80%,10%,No,,Senior leadership,Yes,2.0,80.0,10.0,,-70.0
+2021-371,Yes,Yes,Less than 10% of my time,10%,Yes,80%,They are about the same,No,,5.0,10.0,80.0,5.0
+2021-372,Yes,Yes,100% - All of my time,100% - All of my time,Yes,100% - All of my time,They are about the same,No,,100.0,100.0,100.0,0.0
+2021-373,No,Yes,50% - About half of my time,50% - About half of my time,Yes,50% - About half of my time,They are about the same,No,,50.0,50.0,50.0,0.0
+2021-374,Yes,Yes,20%,Less than 10% of my time,Yes,20%,Senior leadership,No,,20.0,5.0,20.0,-15.0
+2021-375,No,Yes,20%,Less than 10% of my time,No,,They are about the same,No,,20.0,5.0,,-15.0
+2021-376,No,No,,,No,,They are about the same,No,,,,,
+2021-377,No,Yes,Less than 10% of my time,Less than 10% of my time,Unsure,,They are about the same,No,,5.0,5.0,,0.0
+2021-378,Yes,Yes,60%,60%,Yes,60%,Senior leadership,No,,60.0,60.0,60.0,0.0
+2021-379,Yes,Yes,100% - All of my time,70%,No,,My direct manger(s),Yes,5.0,100.0,70.0,,-30.0
+2021-380,Yes,Yes,60%,20%,Yes,50% - About half of my time,My direct manger(s),No,,60.0,20.0,50.0,-40.0
+2021-381,No,Yes,100% - All of my time,50% - About half of my time,Yes,100% - All of my time,They are about the same,Yes,10.0,100.0,50.0,100.0,-50.0
+2021-382,Yes,Yes,10%,Less than 10% of my time,Yes,Less than 10% of my time,They are about the same,No,,10.0,5.0,5.0,-5.0
+2021-383,No,Yes,50% - About half of my time,50% - About half of my time,Yes,50% - About half of my time,My direct manger(s),Yes,2.0,50.0,50.0,50.0,0.0
+2021-384,Yes,Yes,40%,60%,Yes,80%,Senior leadership,No,,40.0,60.0,80.0,20.0
+2021-385,Yes,Yes,Less than 10% of my time,Less than 10% of my time,Yes,Less than 10% of my time,Senior leadership,Yes,5.0,5.0,5.0,5.0,0.0
+2021-386,No,Yes,30%,50% - About half of my time,No,,My direct manger(s),No,,30.0,50.0,,20.0
+2021-387,Yes,No,,,Yes,50% - About half of my time,My direct manger(s),Yes,5.0,,,50.0,
+2021-388,Yes,Yes,10%,Less than 10% of my time,Yes,10%,They are about the same,No,,10.0,5.0,10.0,-5.0
+2021-389,Yes,Yes,50% - About half of my time,80%,Yes,50% - About half of my time,My direct manger(s),No,,50.0,80.0,50.0,30.0
+2021-390,Yes,Yes,70%,70%,Yes,30%,My direct manger(s),No,,70.0,70.0,30.0,0.0
+2021-391,Yes,Yes,40%,80%,Yes,50% - About half of my time,My direct manger(s),No,,40.0,80.0,50.0,40.0
+2021-392,No,No,,,No,,They are about the same,No,,,,,
+2021-393,Yes,Yes,Less than 10% of my time,Less than 10% of my time,Yes,50% - About half of my time,They are about the same,No,,5.0,5.0,50.0,0.0
+2021-394,No,Yes,40%,20%,Unsure,,Senior leadership,No,,40.0,20.0,,-20.0
+2021-395,No,Yes,50% - About half of my time,50% - About half of my time,No,,Senior leadership,Yes,10.0,50.0,50.0,,0.0
+2021-396,Yes,Yes,100% - All of my time,100% - All of my time,Yes,20%,They are about the same,No,,100.0,100.0,20.0,0.0
+2021-397,Yes,No,,,Yes,40%,They are about the same,No,,,,40.0,
+2021-398,Yes,Yes,10%,40%,No,,Senior leadership,No,,10.0,40.0,,30.0
+2021-399,Yes,No,,,No,,My direct manger(s),No,,,,,
+2021-400,No,No,,,Yes,60%,Senior leadership,No,,,,60.0,
+2021-401,No,Yes,40%,50% - About half of my time,Unsure,,Senior leadership,No,,40.0,50.0,,10.0
+2021-402,No,No,,,No,,They are about the same,No,,,,,
+2021-403,No,Yes,80%,90%,Yes,90%,They are about the same,Yes,5.0,80.0,90.0,90.0,10.0
+2021-404,Yes,No,,,Unsure,,My direct manger(s),Yes,20.0,,,,
+2021-405,Yes,Yes,50% - About half of my time,40%,Yes,40%,My direct manger(s),Yes,20.0,50.0,40.0,40.0,-10.0
+2021-406,Yes,Yes,30%,30%,Yes,20%,They are about the same,No,,30.0,30.0,20.0,0.0
+2021-407,Yes,Yes,20%,50% - About half of my time,Yes,80%,They are about the same,No,,20.0,50.0,80.0,30.0
+2021-408,Yes,Yes,50% - About half of my time,50% - About half of my time,Yes,50% - About half of my time,My direct manger(s),Yes,20.0,50.0,50.0,50.0,0.0
+2021-409,Yes,No,,,Yes,40%,My direct manger(s),No,,,,40.0,
+2021-410,Yes,Yes,40%,40%,Yes,50% - About half of my time,They are about the same,No,,40.0,40.0,50.0,0.0
+2021-411,Yes,Yes,60%,80%,No,,They are about the same,No,,60.0,80.0,,20.0
+2021-412,Yes,Yes,10%,100% - All of my time,Yes,50% - About half of my time,They are about the same,Yes,20.0,10.0,100.0,50.0,90.0
+2021-413,No,Yes,Less than 10% of my time,Less than 10% of my time,Yes,90%,They are about the same,No,,5.0,5.0,90.0,0.0
+2021-414,Yes,Yes,40%,30%,Yes,30%,Senior leadership,Yes,1.0,40.0,30.0,30.0,-10.0
+2021-415,Yes,Yes,30%,50% - About half of my time,Yes,30%,My direct manger(s),No,,30.0,50.0,30.0,20.0
+2021-416,No,Yes,10%,Less than 10% of my time,Unsure,,My direct manger(s),No,,10.0,5.0,,-5.0
+2021-417,Yes,No,,,Yes,10%,Senior leadership,Yes,10.0,,,10.0,
+2021-418,No,No,,,Yes,100% - All of my time,They are about the same,No,,,,100.0,
+2021-419,No,No,,,No,,They are about the same,No,,,,,
+2021-420,No,Yes,100% - All of my time,100% - All of my time,Yes,100% - All of my time,My direct manger(s),No,,100.0,100.0,100.0,0.0
+2021-421,Yes,Yes,80%,100% - All of my time,Unsure,,They are about the same,No,,80.0,100.0,,20.0
+2021-422,No,Yes,90%,90%,No,,They are about the same,No,,90.0,90.0,,0.0
+2021-423,Yes,Yes,30%,20%,Yes,30%,My direct manger(s),No,,30.0,20.0,30.0,-10.0
+2021-424,Yes,Yes,30%,Less than 10% of my time,Yes,40%,They are about the same,Yes,20.0,30.0,5.0,40.0,-25.0
+2021-425,No,No,,,No,,They are about the same,No,,,,,
+2021-426,Yes,Yes,20%,20%,Yes,20%,They are about the same,No,,20.0,20.0,20.0,0.0
+2021-427,Yes,Yes,50% - About half of my time,50% - About half of my time,No,,Senior leadership,No,,50.0,50.0,,0.0
+2021-428,Yes,Yes,80%,80%,Unsure,,They are about the same,No,,80.0,80.0,,0.0
+2021-429,Yes,Yes,30%,60%,Yes,30%,Senior leadership,Yes,55.00000000000001,30.0,60.0,30.0,30.0
+2021-430,No,No,,,No,,My direct manger(s),No,,,,,
+2021-431,No,Yes,30%,Less than 10% of my time,Yes,100% - All of my time,My direct manger(s),No,,30.0,5.0,100.0,-25.0
+2021-432,Yes,Yes,40%,30%,Yes,20%,My direct manger(s),No,,40.0,30.0,20.0,-10.0
+2021-433,No,No,,,No,,They are about the same,No,,,,,
+2021-434,Yes,Yes,20%,50% - About half of my time,Unsure,,They are about the same,Yes,10.0,20.0,50.0,,30.0
+2021-435,Yes,No,,,Yes,50% - About half of my time,Senior leadership,No,,,,50.0,
+2021-436,No,Yes,90%,20%,No,,They are about the same,No,,90.0,20.0,,-70.0
+2021-437,Yes,Yes,50% - About half of my time,30%,No,,Senior leadership,Yes,15.0,50.0,30.0,,-20.0
+2021-438,Yes,Yes,40%,50% - About half of my time,Yes,50% - About half of my time,My direct manger(s),Yes,50.0,40.0,50.0,50.0,10.0
+2021-439,Yes,No,,,Yes,40%,They are about the same,No,,,,40.0,
+2021-440,Yes,Yes,20%,20%,Yes,80%,Senior leadership,Yes,2.0,20.0,20.0,80.0,0.0
+2021-441,No,No,,,No,,They are about the same,No,,,,,
+2021-442,Yes,Yes,50% - About half of my time,40%,Yes,30%,My direct manger(s),Yes,30.0,50.0,40.0,30.0,-10.0
+2021-443,Yes,No,,,Yes,50% - About half of my time,They are about the same,Yes,5.0,,,50.0,
+2021-444,Yes,No,,,No,,My direct manger(s),No,,,,,
+2021-445,Yes,No,,,Yes,50% - About half of my time,They are about the same,No,,,,50.0,
+2021-446,Yes,Yes,80%,100% - All of my time,Yes,20%,Senior leadership,Yes,10.0,80.0,100.0,20.0,20.0
+2021-447,Yes,Yes,20%,20%,Unsure,,They are about the same,No,,20.0,20.0,,0.0
+2021-448,Yes,Yes,70%,80%,Yes,50% - About half of my time,My direct manger(s),Yes,10.0,70.0,80.0,50.0,10.0
+2021-449,No,No,,,Yes,100% - All of my time,They are about the same,Yes,5.0,,,100.0,
+2021-450,Yes,Yes,20%,20%,Yes,20%,My direct manger(s),Yes,20.0,20.0,20.0,20.0,0.0
+2021-451,No,Yes,Less than 10% of my time,Less than 10% of my time,Yes,100% - All of my time,Senior leadership,No,,5.0,5.0,100.0,0.0
+2021-452,Yes,No,,,No,,They are about the same,No,,,,,
+2021-453,No,Yes,40%,30%,No,,Senior leadership,Yes,10.0,40.0,30.0,,-10.0
+2021-454,Yes,Yes,20%,30%,Yes,80%,Senior leadership,No,,20.0,30.0,80.0,10.0
+2021-455,No,No,,,Yes,50% - About half of my time,They are about the same,Yes,20.0,,,50.0,
+2021-456,Yes,No,,,No,,They are about the same,Yes,15.0,,,,
+2021-457,No,Yes,20%,50% - About half of my time,No,,They are about the same,No,,20.0,50.0,,30.0
+2021-458,Yes,Yes,40%,40%,Yes,60%,They are about the same,Yes,5.0,40.0,40.0,60.0,0.0
+2021-459,No,No,,,No,,They are about the same,No,,,,,
+2021-460,No,No,,,No,,They are about the same,No,,,,,
+2021-461,Yes,Yes,Less than 10% of my time,10%,Yes,80%,My direct manger(s),No,,5.0,10.0,80.0,5.0
+2021-462,No,No,,,Yes,100% - All of my time,They are about the same,No,,,,100.0,
+2021-463,Yes,No,,,Unsure,,My direct manger(s),Yes,5.0,,,,
+2021-464,Yes,Yes,Less than 10% of my time,50% - About half of my time,Yes,100% - All of my time,They are about the same,Yes,5.0,5.0,50.0,100.0,45.0
+2021-465,No,Yes,10%,40%,Yes,10%,My direct manger(s),Yes,34.0,10.0,40.0,10.0,30.0
+2021-466,No,Yes,40%,60%,No,,They are about the same,Yes,10.0,40.0,60.0,,20.0
+2021-467,Yes,Yes,50% - About half of my time,60%,Yes,60%,Senior leadership,No,,50.0,60.0,60.0,10.0
+2021-468,No,No,,,No,,They are about the same,No,,,,,
+2021-469,Yes,Yes,100% - All of my time,100% - All of my time,No,,Senior leadership,No,,100.0,100.0,,0.0
+2021-470,Yes,Yes,50% - About half of my time,50% - About half of my time,Yes,30%,My direct manger(s),No,,50.0,50.0,30.0,0.0
+2021-471,No,Yes,Less than 10% of my time,10%,No,,My direct manger(s),Yes,5.0,5.0,10.0,,5.0
+2021-472,No,No,,,No,,They are about the same,No,,,,,
+2021-473,Yes,No,,,No,,They are about the same,No,,,,,
+2021-474,No,No,,,Yes,100% - All of my time,My direct manger(s),No,,,,100.0,
+2021-475,No,Yes,50% - About half of my time,50% - About half of my time,Yes,50% - About half of my time,They are about the same,Yes,23.0,50.0,50.0,50.0,0.0
+2021-476,Yes,Yes,50% - About half of my time,50% - About half of my time,Yes,50% - About half of my time,My direct manger(s),Yes,20.0,50.0,50.0,50.0,0.0
+2021-477,No,Yes,40%,50% - About half of my time,Yes,50% - About half of my time,My direct manger(s),No,,40.0,50.0,50.0,10.0
+2021-478,Yes,Yes,Less than 10% of my time,20%,Yes,20%,They are about the same,No,,5.0,20.0,20.0,15.0
+2021-479,Yes,Yes,10%,Less than 10% of my time,Yes,50% - About half of my time,They are about the same,Yes,10.0,10.0,5.0,50.0,-5.0
+2021-480,Yes,No,,,No,,They are about the same,No,,,,,
+2021-481,Yes,Yes,Less than 10% of my time,10%,No,,They are about the same,No,,5.0,10.0,,5.0
+2021-482,Yes,Yes,20%,60%,Yes,20%,Senior leadership,Yes,20.0,20.0,60.0,20.0,40.0
+2021-483,No,Yes,70%,70%,Unsure,,They are about the same,No,,70.0,70.0,,0.0
+2021-484,Yes,Yes,70%,50% - About half of my time,No,,Senior leadership,Yes,10.0,70.0,50.0,,-20.0
+2021-485,Yes,Yes,Less than 10% of my time,Less than 10% of my time,Yes,Less than 10% of my time,My direct manger(s),No,,5.0,5.0,5.0,0.0
+2021-486,Yes,Yes,10%,10%,No,,My direct manger(s),Yes,5.0,10.0,10.0,,0.0
+2021-487,Yes,No,,,No,,They are about the same,No,,,,,
+2021-488,Yes,Yes,10%,10%,Yes,30%,Senior leadership,Yes,1.0,10.0,10.0,30.0,0.0
+2021-489,Yes,No,,,Unsure,,They are about the same,Yes,10.0,,,,
+2021-490,Yes,Yes,10%,10%,No,,They are about the same,No,,10.0,10.0,,0.0
+2021-491,Yes,No,,,No,,My direct manger(s),No,,,,,
+2021-492,Yes,Yes,60%,50% - About half of my time,Yes,60%,They are about the same,No,,60.0,50.0,60.0,-10.0
+2021-493,Yes,No,,,Yes,50% - About half of my time,They are about the same,Yes,10.0,,,50.0,
+2021-494,No,Yes,Less than 10% of my time,Less than 10% of my time,No,,My direct manger(s),No,,5.0,5.0,,0.0
+2021-495,Yes,Yes,20%,100% - All of my time,Yes,40%,My direct manger(s),No,,20.0,100.0,40.0,80.0
+2021-496,Yes,Yes,10%,Less than 10% of my time,Yes,20%,My direct manger(s),No,,10.0,5.0,20.0,-5.0
+2021-497,Yes,Yes,10%,10%,Unsure,,My direct manger(s),No,,10.0,10.0,,0.0
+2021-498,Yes,No,,,Yes,100% - All of my time,They are about the same,No,,,,100.0,
+2021-499,No,No,,,Yes,20%,They are about the same,Yes,3.0,,,20.0,
+2021-500,No,Yes,20%,20%,Yes,20%,Senior leadership,No,,20.0,20.0,20.0,0.0
+2021-501,No,No,,,Yes,20%,They are about the same,No,,,,20.0,
+2021-502,Yes,Yes,100% - All of my time,100% - All of my time,Yes,100% - All of my time,My direct manger(s),No,,100.0,100.0,100.0,0.0
+2021-503,No,No,,,Yes,100% - All of my time,They are about the same,Yes,2.0,,,100.0,
+2021-504,Yes,Yes,70%,50% - About half of my time,Yes,80%,They are about the same,No,,70.0,50.0,80.0,-20.0
+2021-505,Yes,Yes,30%,10%,Yes,60%,They are about the same,No,,30.0,10.0,60.0,-20.0
+2021-506,Yes,Yes,Less than 10% of my time,Less than 10% of my time,Yes,Less than 10% of my time,They are about the same,No,,5.0,5.0,5.0,0.0
+2021-507,Yes,No,,,No,,They are about the same,No,,,,,
+2021-508,Yes,No,,,Yes,20%,My direct manger(s),No,,,,20.0,
+2021-509,Yes,Yes,30%,40%,Yes,60%,Senior leadership,Yes,15.0,30.0,40.0,60.0,10.0
+2021-510,Yes,Yes,60%,30%,No,,My direct manger(s),Yes,20.0,60.0,30.0,,-30.0
+2021-511,No,No,,,No,,They are about the same,No,,,,,
+2021-512,Yes,Yes,40%,40%,Yes,40%,Senior leadership,Yes,5.0,40.0,40.0,40.0,0.0
+2021-513,No,No,,,Yes,20%,Senior leadership,No,,,,20.0,
+2021-514,Yes,Yes,Less than 10% of my time,Less than 10% of my time,No,,They are about the same,Yes,1.0,5.0,5.0,,0.0
+2021-515,Yes,Yes,90%,90%,Yes,40%,My direct manger(s),Yes,60.0,90.0,90.0,40.0,0.0
+2021-516,Yes,No,,,No,,They are about the same,No,,,,,
+2021-517,No,Yes,100% - All of my time,80%,Yes,Less than 10% of my time,Senior leadership,No,,100.0,80.0,5.0,-20.0
+2021-518,Yes,Yes,30%,50% - About half of my time,Yes,80%,Senior leadership,No,,30.0,50.0,80.0,20.0
+2021-519,Yes,Yes,20%,50% - About half of my time,Yes,80%,My direct manger(s),Yes,10.0,20.0,50.0,80.0,30.0
+2021-520,Yes,No,,,Yes,60%,They are about the same,Yes,50.0,,,60.0,
+2021-521,Yes,Yes,Less than 10% of my time,Less than 10% of my time,No,,They are about the same,No,,5.0,5.0,,0.0
+2021-522,Yes,No,,,Yes,70%,My direct manger(s),Yes,40.0,,,70.0,
+2021-523,Yes,Yes,50% - About half of my time,50% - About half of my time,Yes,50% - About half of my time,Senior leadership,No,,50.0,50.0,50.0,0.0
+2021-524,Yes,Yes,50% - About half of my time,100% - All of my time,Yes,100% - All of my time,They are about the same,Yes,6.0,50.0,100.0,100.0,50.0
+2021-525,No,Yes,50% - About half of my time,50% - About half of my time,Unsure,,They are about the same,No,,50.0,50.0,,0.0
+2021-526,Yes,Yes,30%,Less than 10% of my time,Yes,20%,My direct manger(s),No,,30.0,5.0,20.0,-25.0
+2021-527,No,No,,,No,,My direct manger(s),No,,,,,
+2021-528,No,No,,,Yes,80%,They are about the same,No,,,,80.0,
+2021-529,Yes,Yes,90%,50% - About half of my time,Yes,80%,They are about the same,No,,90.0,50.0,80.0,-40.0
+2021-530,Yes,No,,,Yes,10%,They are about the same,No,,,,10.0,
+2021-531,Yes,Yes,30%,20%,Yes,30%,Senior leadership,Yes,50.0,30.0,20.0,30.0,-10.0
+2021-532,Yes,No,,,No,,My direct manger(s),No,,,,,
+2021-533,Yes,Yes,20%,60%,Yes,80%,They are about the same,Yes,10.0,20.0,60.0,80.0,40.0
+2021-534,Yes,Yes,50% - About half of my time,40%,Yes,30%,My direct manger(s),Yes,20.0,50.0,40.0,30.0,-10.0
+2021-535,Yes,Yes,40%,60%,Yes,50% - About half of my time,My direct manger(s),Yes,55.00000000000001,40.0,60.0,50.0,20.0
+2021-536,No,No,,,No,,They are about the same,No,,,,,
+2021-537,Yes,Yes,20%,20%,Yes,20%,Senior leadership,Yes,5.0,20.0,20.0,20.0,0.0
+2021-538,Yes,Yes,Less than 10% of my time,10%,Yes,80%,They are about the same,No,,5.0,10.0,80.0,5.0
+2021-539,No,No,,,Unsure,,They are about the same,No,,,,,
+2021-540,Yes,Yes,Less than 10% of my time,Less than 10% of my time,Yes,60%,My direct manger(s),No,,5.0,5.0,60.0,0.0
+2021-541,Yes,Yes,70%,70%,Yes,70%,Senior leadership,Yes,50.0,70.0,70.0,70.0,0.0
+2021-542,Yes,Yes,40%,80%,Yes,40%,My direct manger(s),Yes,10.0,40.0,80.0,40.0,40.0
+2021-543,No,Yes,Less than 10% of my time,50% - About half of my time,No,,They are about the same,Yes,10.0,5.0,50.0,,45.0
+2021-544,No,No,,,Unsure,,My direct manger(s),Yes,5.0,,,,
+2021-545,Yes,Yes,10%,10%,No,,Senior leadership,No,,10.0,10.0,,0.0
+2021-546,Yes,Yes,40%,40%,Yes,40%,My direct manger(s),Yes,5.0,40.0,40.0,40.0,0.0
+2021-547,Yes,Yes,20%,20%,Yes,40%,Senior leadership,No,,20.0,20.0,40.0,0.0
+2021-548,Yes,Yes,40%,80%,Yes,20%,They are about the same,Yes,10.0,40.0,80.0,20.0,40.0
+2021-549,Yes,No,,,No,,They are about the same,Yes,5.0,,,,
+2021-550,Yes,Yes,10%,10%,Yes,10%,My direct manger(s),Yes,10.0,10.0,10.0,10.0,0.0
+2021-551,Yes,No,,,Unsure,,They are about the same,No,,,,,
+2021-552,Yes,Yes,10%,10%,Yes,90%,Senior leadership,Yes,10.0,10.0,10.0,90.0,0.0
+2021-553,Yes,Yes,30%,40%,Yes,70%,My direct manger(s),Yes,45.0,30.0,40.0,70.0,10.0
+2021-554,Yes,No,,,Yes,Less than 10% of my time,They are about the same,Yes,65.0,,,5.0,
+2021-555,Yes,No,,,Yes,40%,Senior leadership,No,,,,40.0,
+2021-556,Yes,Yes,30%,50% - About half of my time,Yes,30%,They are about the same,Yes,5.0,30.0,50.0,30.0,20.0
+2021-557,No,Yes,50% - About half of my time,20%,Unsure,,They are about the same,No,,50.0,20.0,,-30.0
+2021-558,Yes,Yes,30%,80%,Unsure,,They are about the same,No,,30.0,80.0,,50.0
+2021-559,No,No,,,No,,They are about the same,Yes,5.0,,,,
+2021-560,Yes,Yes,40%,20%,No,,They are about the same,No,,40.0,20.0,,-20.0
+2021-561,Yes,Yes,90%,60%,No,,My direct manger(s),Yes,5.0,90.0,60.0,,-30.0
+2021-562,Yes,Yes,40%,60%,Unsure,,They are about the same,No,,40.0,60.0,,20.0
+2021-563,Yes,Yes,Less than 10% of my time,20%,Yes,30%,My direct manger(s),No,,5.0,20.0,30.0,15.0
+2021-564,Yes,Yes,50% - About half of my time,40%,Yes,100% - All of my time,Senior leadership,Yes,80.0,50.0,40.0,100.0,-10.0
+2021-565,Yes,Yes,30%,40%,Yes,20%,My direct manger(s),Yes,25.0,30.0,40.0,20.0,10.0
+2021-566,Yes,Yes,10%,Less than 10% of my time,No,,They are about the same,Yes,20.0,10.0,5.0,,-5.0
+2021-567,Yes,Yes,Less than 10% of my time,Less than 10% of my time,No,,They are about the same,No,,5.0,5.0,,0.0
+2021-568,No,No,,,No,,They are about the same,No,,,,,
+2021-569,No,Yes,10%,10%,Unsure,,They are about the same,No,,10.0,10.0,,0.0
+2021-570,No,No,,,Yes,100% - All of my time,They are about the same,No,,,,100.0,
+2021-571,Yes,No,,,Yes,40%,They are about the same,Yes,10.0,,,40.0,
+2021-572,Yes,Yes,40%,80%,Yes,30%,Senior leadership,Yes,10.0,40.0,80.0,30.0,40.0
+2021-573,Yes,No,,,No,,They are about the same,Yes,10.0,,,,
+2021-574,Yes,Yes,50% - About half of my time,40%,Yes,60%,My direct manger(s),Yes,78.0,50.0,40.0,60.0,-10.0
+2021-575,Yes,Yes,80%,80%,No,,They are about the same,No,,80.0,80.0,,0.0
+2021-576,Yes,No,,,Yes,100% - All of my time,They are about the same,No,,,,100.0,
+2021-577,Yes,Yes,Less than 10% of my time,80%,Yes,80%,They are about the same,No,,5.0,80.0,80.0,75.0
+2021-578,No,No,,,Yes,100% - All of my time,They are about the same,Yes,5.0,,,100.0,
+2021-579,Yes,No,,,Yes,60%,Senior leadership,No,,,,60.0,
+2021-580,No,Yes,10%,10%,Yes,30%,They are about the same,No,,10.0,10.0,30.0,0.0
+2021-581,Yes,Yes,40%,50% - About half of my time,Yes,40%,My direct manger(s),Yes,40.0,40.0,50.0,40.0,10.0
+2021-582,No,No,,,No,,Senior leadership,No,,,,,
+2021-583,No,No,,,No,,They are about the same,No,,,,,
+2021-584,Yes,Yes,50% - About half of my time,20%,Yes,30%,They are about the same,No,,50.0,20.0,30.0,-30.0
+2021-585,Yes,Yes,100% - All of my time,100% - All of my time,Yes,100% - All of my time,My direct manger(s),Yes,99.0,100.0,100.0,100.0,0.0
+2021-586,No,No,,,Yes,100% - All of my time,They are about the same,Yes,10.0,,,100.0,
+2021-587,No,Yes,30%,20%,Yes,80%,Senior leadership,No,,30.0,20.0,80.0,-10.0
+2021-588,No,Yes,10%,Less than 10% of my time,No,,They are about the same,No,,10.0,5.0,,-5.0
+2021-589,Yes,Yes,20%,20%,Yes,20%,My direct manger(s),No,,20.0,20.0,20.0,0.0
+2021-590,Yes,Yes,20%,80%,Yes,60%,My direct manger(s),No,,20.0,80.0,60.0,60.0
+2021-591,No,No,,,Yes,20%,Senior leadership,Yes,2.0,,,20.0,
+2021-592,Yes,Yes,Less than 10% of my time,Less than 10% of my time,Unsure,,They are about the same,No,,5.0,5.0,,0.0
+2021-593,Yes,Yes,30%,30%,No,,Senior leadership,No,,30.0,30.0,,0.0
+2021-594,Yes,Yes,40%,50% - About half of my time,No,,They are about the same,No,,40.0,50.0,,10.0
+2021-595,Yes,Yes,10%,20%,Yes,100% - All of my time,They are about the same,No,,10.0,20.0,100.0,10.0
+2021-596,Yes,No,,,Yes,50% - About half of my time,Senior leadership,No,,,,50.0,
+2021-597,Yes,Yes,20%,20%,Yes,20%,My direct manger(s),Yes,20.0,20.0,20.0,20.0,0.0
+2021-598,Yes,Yes,90%,90%,Yes,10%,They are about the same,No,,90.0,90.0,10.0,0.0
+2021-599,Yes,Yes,10%,10%,Unsure,,They are about the same,Yes,20.0,10.0,10.0,,0.0
+2021-600,No,No,,,Yes,60%,They are about the same,No,,,,60.0,
+2021-601,Yes,No,,,Unsure,,They are about the same,No,,,,,
+2021-602,Yes,No,,,No,,My direct manger(s),No,,,,,
+2021-603,Yes,Yes,50% - About half of my time,70%,Yes,30%,Senior leadership,Yes,60.0,50.0,70.0,30.0,20.0
+2021-604,Yes,Yes,80%,60%,Yes,70%,My direct manger(s),Yes,10.0,80.0,60.0,70.0,-20.0
+2021-605,Yes,No,,,Yes,30%,They are about the same,Yes,10.0,,,30.0,
+2021-606,No,No,,,No,,They are about the same,No,,,,,
+2021-607,Yes,No,,,Yes,100% - All of my time,My direct manger(s),Yes,10.0,,,100.0,
+2021-608,Yes,No,,,Unsure,,They are about the same,No,,,,,
+2021-609,Yes,Yes,20%,50% - About half of my time,No,,Senior leadership,Yes,10.0,20.0,50.0,,30.0
+2021-610,Yes,Yes,20%,20%,Yes,50% - About half of my time,My direct manger(s),Yes,10.0,20.0,20.0,50.0,0.0
+2021-611,Yes,Yes,80%,80%,Yes,70%,Senior leadership,Yes,56.00000000000001,80.0,80.0,70.0,0.0
+2021-612,Yes,No,,,Yes,60%,They are about the same,Yes,5.0,,,60.0,
+2021-613,Yes,Yes,40%,50% - About half of my time,Yes,50% - About half of my time,They are about the same,No,,40.0,50.0,50.0,10.0
+2021-614,No,Yes,20%,30%,No,,My direct manger(s),Yes,10.0,20.0,30.0,,10.0
+2021-615,Yes,Yes,40%,50% - About half of my time,Yes,20%,My direct manger(s),No,,40.0,50.0,20.0,10.0
+2021-616,No,Yes,20%,20%,No,,They are about the same,No,,20.0,20.0,,0.0
+2021-617,Yes,Yes,30%,50% - About half of my time,Yes,100% - All of my time,Senior leadership,No,,30.0,50.0,100.0,20.0
+2021-618,Yes,No,,,Yes,20%,They are about the same,Yes,10.0,,,20.0,
+2021-619,Yes,Yes,10%,Less than 10% of my time,Yes,20%,They are about the same,No,,10.0,5.0,20.0,-5.0
+2021-620,Yes,Yes,50% - About half of my time,50% - About half of my time,Yes,50% - About half of my time,My direct manger(s),No,,50.0,50.0,50.0,0.0
+2021-621,No,No,,,Yes,80%,They are about the same,Yes,10.0,,,80.0,
+2021-622,Yes,No,,,Yes,Less than 10% of my time,They are about the same,No,,,,5.0,
+2021-623,No,No,,,No,,They are about the same,Yes,20.0,,,,
+2021-624,No,No,,,Unsure,,My direct manger(s),No,,,,,
+2021-625,Yes,Yes,90%,90%,No,,My direct manger(s),No,,90.0,90.0,,0.0
+2021-626,Yes,No,,,No,,My direct manger(s),Yes,20.0,,,,
+2021-627,Yes,Yes,60%,60%,Unsure,,They are about the same,No,,60.0,60.0,,0.0
+2021-628,No,Yes,50% - About half of my time,30%,Yes,70%,Senior leadership,No,,50.0,30.0,70.0,-20.0
+2021-629,No,No,,,No,,They are about the same,Yes,5.0,,,,
+2021-630,Yes,No,,,Unsure,,They are about the same,No,,,,,
+2021-631,Yes,Yes,30%,80%,Yes,30%,They are about the same,No,,30.0,80.0,30.0,50.0
+2021-632,Yes,Yes,30%,30%,Yes,20%,My direct manger(s),Yes,25.0,30.0,30.0,20.0,0.0
+2021-633,Yes,Yes,20%,20%,Yes,20%,My direct manger(s),Yes,8.0,20.0,20.0,20.0,0.0
+2021-634,Yes,Yes,40%,30%,Yes,20%,My direct manger(s),No,,40.0,30.0,20.0,-10.0
+2021-635,Yes,Yes,30%,30%,Unsure,,They are about the same,No,,30.0,30.0,,0.0
+2021-636,No,Yes,50% - About half of my time,50% - About half of my time,Yes,30%,They are about the same,Yes,20.0,50.0,50.0,30.0,0.0
+2021-637,Yes,Yes,60%,60%,Yes,40%,My direct manger(s),Yes,12.0,60.0,60.0,40.0,0.0
+2021-638,Yes,Yes,70%,30%,Yes,20%,My direct manger(s),No,,70.0,30.0,20.0,-40.0
+2021-639,Yes,Yes,50% - About half of my time,80%,Yes,50% - About half of my time,My direct manger(s),Yes,10.0,50.0,80.0,50.0,30.0
+2021-640,No,No,,,Unsure,,They are about the same,No,,,,,
+2021-641,Yes,Yes,20%,20%,Yes,20%,They are about the same,No,,20.0,20.0,20.0,0.0
+2021-642,No,Yes,Less than 10% of my time,50% - About half of my time,Yes,100% - All of my time,My direct manger(s),No,,5.0,50.0,100.0,45.0
+2021-643,Yes,Yes,Less than 10% of my time,Less than 10% of my time,No,,My direct manger(s),Yes,5.0,5.0,5.0,,0.0
+2021-644,Yes,Yes,20%,20%,No,,Senior leadership,Yes,23.0,20.0,20.0,,0.0
+2021-645,Yes,No,,,Yes,20%,My direct manger(s),No,,,,20.0,
+2021-646,Yes,Yes,30%,50% - About half of my time,No,,They are about the same,No,,30.0,50.0,,20.0
+2021-647,Yes,Yes,Less than 10% of my time,10%,No,,Senior leadership,No,,5.0,10.0,,5.0
+2021-648,Yes,No,,,No,,They are about the same,No,,,,,
+2021-649,No,Yes,Less than 10% of my time,30%,No,,They are about the same,No,,5.0,30.0,,25.0
+2021-650,Yes,Yes,50% - About half of my time,50% - About half of my time,Yes,50% - About half of my time,My direct manger(s),Yes,45.0,50.0,50.0,50.0,0.0
+2021-651,Yes,Yes,10%,70%,Unsure,,They are about the same,No,,10.0,70.0,,60.0
+2021-652,Yes,Yes,Less than 10% of my time,Less than 10% of my time,Yes,20%,They are about the same,No,,5.0,5.0,20.0,0.0
+2021-653,No,No,,,Yes,40%,My direct manger(s),No,,,,40.0,
+2021-654,Yes,Yes,80%,100% - All of my time,No,,They are about the same,No,,80.0,100.0,,20.0
+2021-655,No,Yes,70%,100% - All of my time,No,,They are about the same,Yes,20.0,70.0,100.0,,30.0
+2021-656,Yes,Yes,20%,Less than 10% of my time,Unsure,,They are about the same,No,,20.0,5.0,,-15.0
+2021-657,No,Yes,Less than 10% of my time,100% - All of my time,Yes,100% - All of my time,They are about the same,Yes,15.0,5.0,100.0,100.0,95.0
+2021-658,No,Yes,Less than 10% of my time,Less than 10% of my time,No,,They are about the same,No,,5.0,5.0,,0.0
+2021-659,Yes,Yes,Less than 10% of my time,Less than 10% of my time,Yes,Less than 10% of my time,They are about the same,No,,5.0,5.0,5.0,0.0
+2021-660,No,Yes,Less than 10% of my time,20%,No,,They are about the same,No,,5.0,20.0,,15.0
+2021-661,No,No,,,No,,They are about the same,No,,,,,
+2021-662,Yes,Yes,60%,80%,Yes,40%,My direct manger(s),Yes,10.0,60.0,80.0,40.0,20.0
+2021-663,Yes,Yes,Less than 10% of my time,Less than 10% of my time,Yes,40%,They are about the same,No,,5.0,5.0,40.0,0.0
+2021-664,No,No,,,No,,They are about the same,No,,,,,
+2021-665,Yes,Yes,Less than 10% of my time,Less than 10% of my time,No,,My direct manger(s),No,,5.0,5.0,,0.0
+2021-666,Yes,Yes,30%,10%,Yes,20%,They are about the same,No,,30.0,10.0,20.0,-20.0
+2021-667,Yes,Yes,100% - All of my time,50% - About half of my time,Yes,50% - About half of my time,They are about the same,No,,100.0,50.0,50.0,-50.0
+2021-668,Yes,Yes,Less than 10% of my time,Less than 10% of my time,No,,They are about the same,Yes,5.0,5.0,5.0,,0.0
+2021-669,Yes,No,,,Unsure,,They are about the same,No,,,,,
+2021-670,Yes,Yes,50% - About half of my time,10%,Yes,80%,My direct manger(s),No,,50.0,10.0,80.0,-40.0
+2021-671,Yes,Yes,Less than 10% of my time,10%,Yes,40%,They are about the same,No,,5.0,10.0,40.0,5.0
+2021-672,Yes,Yes,10%,20%,Unsure,,They are about the same,No,,10.0,20.0,,10.0
+2021-673,No,No,,,Unsure,,They are about the same,No,,,,,
+2021-674,Yes,Yes,Less than 10% of my time,Less than 10% of my time,No,,Senior leadership,No,,5.0,5.0,,0.0
+2021-675,Yes,No,,,No,,Senior leadership,Yes,5.0,,,,
+2021-676,No,Yes,30%,30%,Yes,70%,They are about the same,No,,30.0,30.0,70.0,0.0
+2021-677,No,Yes,Less than 10% of my time,30%,No,,Senior leadership,No,,5.0,30.0,,25.0
+2021-678,Yes,Yes,Less than 10% of my time,Less than 10% of my time,No,,They are about the same,No,,5.0,5.0,,0.0
+2021-679,Yes,Yes,20%,30%,Yes,50% - About half of my time,They are about the same,Yes,10.0,20.0,30.0,50.0,10.0
+2021-680,No,Yes,50% - About half of my time,50% - About half of my time,Unsure,,They are about the same,No,,50.0,50.0,,0.0
+2021-681,Yes,Yes,20%,10%,Yes,40%,They are about the same,Yes,20.0,20.0,10.0,40.0,-10.0
+2021-682,Yes,No,,,No,,They are about the same,No,,,,,
+2021-683,No,No,,,Unsure,,My direct manger(s),No,,,,,
+2021-684,Yes,No,,,Yes,60%,They are about the same,No,,,,60.0,
+2021-685,No,No,,,Yes,20%,They are about the same,No,,,,20.0,
+2021-686,Yes,Yes,50% - About half of my time,Less than 10% of my time,Yes,50% - About half of my time,They are about the same,No,,50.0,5.0,50.0,-45.0
+2021-687,No,No,,,No,,They are about the same,No,,,,,
+2021-688,Yes,No,,,No,,They are about the same,No,,,,,
+2021-689,No,Yes,Less than 10% of my time,Less than 10% of my time,Unsure,,They are about the same,No,,5.0,5.0,,0.0
+2021-690,Yes,Yes,20%,20%,Yes,20%,My direct manger(s),Yes,10.0,20.0,20.0,20.0,0.0
+2021-691,Yes,Yes,10%,Less than 10% of my time,Unsure,,They are about the same,Yes,1.0,10.0,5.0,,-5.0
+2021-692,Yes,Yes,10%,10%,Yes,20%,Senior leadership,Yes,5.0,10.0,10.0,20.0,0.0
+2021-693,No,Yes,20%,40%,Yes,20%,My direct manger(s),No,,20.0,40.0,20.0,20.0
+2021-694,No,No,,,No,,They are about the same,Yes,10.0,,,,
+2021-695,No,No,,,No,,They are about the same,No,,,,,
+2021-696,Yes,No,,,Unsure,,My direct manger(s),Yes,5.0,,,,
+2021-697,No,Yes,30%,100% - All of my time,Yes,20%,They are about the same,No,,30.0,100.0,20.0,70.0
+2021-698,Yes,Yes,20%,20%,No,,My direct manger(s),Yes,5.0,20.0,20.0,,0.0
+2021-699,Yes,Yes,Less than 10% of my time,Less than 10% of my time,Yes,20%,They are about the same,No,,5.0,5.0,20.0,0.0
+2021-700,Yes,No,,,No,,They are about the same,No,,,,,
+2021-701,Yes,No,,,No,,They are about the same,No,,,,,
+2021-702,No,No,,,No,,My direct manger(s),No,,,,,
+2021-703,Yes,No,,,Yes,100% - All of my time,They are about the same,No,,,,100.0,
+2021-704,Yes,Yes,20%,20%,Unsure,,My direct manger(s),No,,20.0,20.0,,0.0
+2021-705,Yes,Yes,50% - About half of my time,50% - About half of my time,No,,They are about the same,Yes,20.0,50.0,50.0,,0.0
+2021-706,Yes,No,,,Yes,60%,They are about the same,No,,,,60.0,
+2021-707,Yes,No,,,Yes,20%,Senior leadership,Yes,10.0,,,20.0,
+2021-708,Yes,No,,,Unsure,,They are about the same,No,,,,,
+2021-709,Yes,No,,,Yes,60%,They are about the same,No,,,,60.0,
+2021-710,Yes,No,,,No,,They are about the same,No,,,,,
+2021-711,Yes,No,,,Yes,20%,They are about the same,No,,,,20.0,
+2021-712,Yes,Yes,90%,90%,No,,They are about the same,No,,90.0,90.0,,0.0
+2021-713,Yes,Yes,Less than 10% of my time,Less than 10% of my time,Yes,40%,They are about the same,No,,5.0,5.0,40.0,0.0
+2021-714,Yes,Yes,Less than 10% of my time,20%,Unsure,,They are about the same,Yes,5.0,5.0,20.0,,15.0
+2021-715,Yes,No,,,No,,They are about the same,No,,,,,
+2021-716,Yes,No,,,No,,Senior leadership,No,,,,,
+2021-717,No,No,,,No,,My direct manger(s),Yes,10.0,,,,
+2021-718,Yes,No,,,Yes,20%,They are about the same,No,,,,20.0,
+2021-719,Yes,No,,,No,,They are about the same,Yes,10.0,,,,
+2021-720,Yes,Yes,Less than 10% of my time,Less than 10% of my time,Yes,40%,They are about the same,No,,5.0,5.0,40.0,0.0
+2021-721,Yes,No,,,No,,They are about the same,No,,,,,
+2021-722,Yes,Yes,10%,80%,Yes,100% - All of my time,My direct manger(s),No,,10.0,80.0,100.0,70.0
+2021-723,Yes,No,,,Yes,100% - All of my time,They are about the same,No,,,,100.0,
+2021-724,Yes,No,,,Unsure,,They are about the same,No,,,,,
+2021-725,Yes,Yes,50% - About half of my time,70%,Yes,50% - About half of my time,They are about the same,Yes,10.0,50.0,70.0,50.0,20.0
+2021-726,Yes,Yes,40%,50% - About half of my time,Yes,40%,They are about the same,Yes,5.0,40.0,50.0,40.0,10.0
+2021-727,Yes,Yes,Less than 10% of my time,10%,Yes,10%,They are about the same,No,,5.0,10.0,10.0,5.0
+2021-728,Yes,No,,,Yes,20%,They are about the same,Yes,10.0,,,20.0,
+2021-729,Yes,No,,,Yes,90%,My direct manger(s),No,,,,90.0,
+2021-730,Yes,No,,,Unsure,,They are about the same,No,,,,,
+2021-731,Yes,Yes,Less than 10% of my time,Less than 10% of my time,Yes,60%,They are about the same,No,,5.0,5.0,60.0,0.0
+2021-732,Yes,No,,,No,,Senior leadership,No,,,,,
+2021-733,Yes,No,,,Yes,20%,They are about the same,No,,,,20.0,
+2021-734,No,No,,,Yes,40%,Senior leadership,No,,,,40.0,
+2021-735,Yes,Yes,100% - All of my time,80%,No,,They are about the same,No,,100.0,80.0,,-20.0
+2021-736,Yes,Yes,Less than 10% of my time,Less than 10% of my time,Yes,100% - All of my time,They are about the same,No,,5.0,5.0,100.0,0.0
+2021-737,Yes,No,,,Yes,40%,They are about the same,No,,,,40.0,
+2021-738,Yes,Yes,Less than 10% of my time,Less than 10% of my time,Unsure,,They are about the same,No,,5.0,5.0,,0.0
+2021-739,Yes,Yes,50% - About half of my time,50% - About half of my time,No,,They are about the same,No,,50.0,50.0,,0.0
+2021-740,No,No,,,Unsure,,They are about the same,No,,,,,
+2021-741,Yes,Yes,20%,50% - About half of my time,Yes,30%,My direct manger(s),No,,20.0,50.0,30.0,30.0
+2021-742,Yes,No,,,Unsure,,They are about the same,No,,,,,
+2021-743,No,No,,,No,,They are about the same,Yes,20.0,,,,
+2021-744,Yes,Yes,80%,80%,No,,They are about the same,No,,80.0,80.0,,0.0
+2021-745,Yes,Yes,20%,80%,Yes,80%,They are about the same,Yes,5.0,20.0,80.0,80.0,60.0
+2021-746,Yes,No,,,Unsure,,They are about the same,No,,,,,
+2021-747,Yes,Yes,20%,20%,No,,They are about the same,No,,20.0,20.0,,0.0
+2021-748,Yes,Yes,90%,90%,No,,They are about the same,Yes,15.0,90.0,90.0,,0.0
+2021-749,No,Yes,20%,40%,Unsure,,Senior leadership,Yes,5.0,20.0,40.0,,20.0
+2021-750,No,No,,,No,,They are about the same,No,,,,,
+2021-751,Yes,Yes,10%,20%,Yes,60%,They are about the same,No,,10.0,20.0,60.0,10.0
+2021-752,No,Yes,Less than 10% of my time,100% - All of my time,No,,Senior leadership,No,,5.0,100.0,,95.0
+2021-753,No,Yes,Less than 10% of my time,Less than 10% of my time,No,,My direct manger(s),Yes,5.0,5.0,5.0,,0.0
+2021-754,Yes,Yes,Less than 10% of my time,Less than 10% of my time,Yes,50% - About half of my time,They are about the same,No,,5.0,5.0,50.0,0.0
+2021-755,Yes,Yes,50% - About half of my time,50% - About half of my time,Yes,50% - About half of my time,They are about the same,No,,50.0,50.0,50.0,0.0
+2021-756,Yes,No,,,No,,They are about the same,No,,,,,
+2021-757,No,Yes,50% - About half of my time,50% - About half of my time,No,,They are about the same,No,,50.0,50.0,,0.0
+2021-758,Yes,Yes,20%,20%,Yes,40%,They are about the same,No,,20.0,20.0,40.0,0.0
+2021-759,Yes,No,,,Yes,20%,They are about the same,No,,,,20.0,
+2021-760,Yes,No,,,Unsure,,They are about the same,No,,,,,
+2021-761,Yes,Yes,90%,90%,Yes,90%,Senior leadership,Yes,5.0,90.0,90.0,90.0,0.0
+2021-762,Yes,Yes,Less than 10% of my time,10%,Yes,60%,They are about the same,No,,5.0,10.0,60.0,5.0
+2021-763,No,Yes,90%,80%,No,,They are about the same,No,,90.0,80.0,,-10.0
+2021-764,No,Yes,50% - About half of my time,100% - All of my time,Yes,50% - About half of my time,My direct manger(s),Yes,5.0,50.0,100.0,50.0,50.0
+2021-765,Yes,Yes,20%,20%,Unsure,,They are about the same,No,,20.0,20.0,,0.0
+2021-766,Yes,No,,,No,,They are about the same,Yes,1.0,,,,
+2021-767,Yes,Yes,Less than 10% of my time,Less than 10% of my time,Yes,40%,They are about the same,Yes,10.0,5.0,5.0,40.0,0.0
+2021-768,Yes,Yes,50% - About half of my time,50% - About half of my time,Yes,100% - All of my time,My direct manger(s),Yes,75.0,50.0,50.0,100.0,0.0
+2021-769,Yes,Yes,50% - About half of my time,50% - About half of my time,No,,They are about the same,No,,50.0,50.0,,0.0
+2021-770,Yes,Yes,20%,20%,Yes,60%,They are about the same,No,,20.0,20.0,60.0,0.0
+2021-771,Yes,No,,,Yes,10%,They are about the same,No,,,,10.0,
+2021-772,Yes,Yes,20%,50% - About half of my time,Yes,60%,They are about the same,Yes,45.0,20.0,50.0,60.0,30.0
+2021-773,No,No,,,Unsure,,They are about the same,No,,,,,
+2021-774,Yes,Yes,Less than 10% of my time,Less than 10% of my time,No,,They are about the same,No,,5.0,5.0,,0.0
+2021-775,Yes,No,,,No,,They are about the same,No,,,,,
+2021-776,Yes,Yes,20%,20%,Unsure,,They are about the same,No,,20.0,20.0,,0.0
+2021-777,Yes,Yes,20%,50% - About half of my time,No,,My direct manger(s),No,,20.0,50.0,,30.0
+2021-778,Yes,Yes,40%,40%,Yes,40%,Senior leadership,Yes,10.0,40.0,40.0,40.0,0.0
+2021-779,Yes,No,,,Yes,90%,They are about the same,No,,,,90.0,
+2021-780,Yes,Yes,Less than 10% of my time,Less than 10% of my time,Yes,100% - All of my time,They are about the same,No,,5.0,5.0,100.0,0.0
+2021-781,Yes,No,,,Yes,50% - About half of my time,They are about the same,No,,,,50.0,
+2021-782,Yes,No,,,Unsure,,They are about the same,No,,,,,
+2021-783,Yes,No,,,Yes,50% - About half of my time,They are about the same,No,,,,50.0,
+2021-784,Yes,Yes,50% - About half of my time,50% - About half of my time,Yes,50% - About half of my time,They are about the same,No,,50.0,50.0,50.0,0.0
+2021-785,Yes,Yes,70%,80%,Yes,40%,My direct manger(s),No,,70.0,80.0,40.0,10.0
+2021-786,Yes,No,,,Yes,100% - All of my time,They are about the same,No,,,,100.0,
+2021-787,Yes,Yes,100% - All of my time,80%,No,,They are about the same,No,,100.0,80.0,,-20.0
+2021-788,No,No,,,No,,They are about the same,No,,,,,
+2021-789,Yes,Yes,20%,Less than 10% of my time,Yes,20%,They are about the same,No,,20.0,5.0,20.0,-15.0
+2021-790,Yes,No,,,Yes,20%,My direct manger(s),Yes,5.0,,,20.0,
+2021-791,Yes,Yes,10%,Less than 10% of my time,Yes,10%,They are about the same,No,,10.0,5.0,10.0,-5.0
+2021-792,Yes,Yes,Less than 10% of my time,Less than 10% of my time,Yes,60%,My direct manger(s),No,,5.0,5.0,60.0,0.0
+2021-793,Yes,Yes,Less than 10% of my time,Less than 10% of my time,No,,My direct manger(s),No,,5.0,5.0,,0.0
+2021-794,No,No,,,Unsure,,My direct manger(s),No,,,,,
+2021-795,Yes,Yes,50% - About half of my time,50% - About half of my time,Yes,50% - About half of my time,Senior leadership,Yes,2.0,50.0,50.0,50.0,0.0
+2021-796,No,No,,,No,,They are about the same,No,,,,,
+2021-797,Yes,Yes,60%,40%,Yes,30%,Senior leadership,Yes,50.0,60.0,40.0,30.0,-20.0
+2021-798,No,No,,,No,,They are about the same,No,,,,,
+2021-799,Yes,No,,,Yes,Less than 10% of my time,They are about the same,No,,,,5.0,
+2021-800,Yes,Yes,80%,40%,Unsure,,They are about the same,Yes,5.0,80.0,40.0,,-40.0
+2021-801,Yes,Yes,100% - All of my time,100% - All of my time,Yes,100% - All of my time,My direct manger(s),Yes,90.0,100.0,100.0,100.0,0.0
+2021-802,Yes,No,,,No,,My direct manger(s),No,,,,,
+2021-803,Yes,Yes,20%,20%,No,,Senior leadership,No,,20.0,20.0,,0.0
+2021-804,Yes,No,,,No,,They are about the same,No,,,,,
+2021-805,Yes,Yes,60%,50% - About half of my time,Yes,80%,My direct manger(s),Yes,60.0,60.0,50.0,80.0,-10.0
+2021-806,Yes,Yes,20%,20%,Yes,40%,They are about the same,Yes,5.0,20.0,20.0,40.0,0.0
+2021-807,No,Yes,30%,50% - About half of my time,No,,They are about the same,No,,30.0,50.0,,20.0
+2021-808,Yes,Yes,20%,Less than 10% of my time,No,,Senior leadership,No,,20.0,5.0,,-15.0
+2021-809,No,No,,,Yes,80%,They are about the same,Yes,20.0,,,80.0,
+2021-810,Yes,Yes,50% - About half of my time,50% - About half of my time,Yes,50% - About half of my time,My direct manger(s),Yes,20.0,50.0,50.0,50.0,0.0
+2021-811,Yes,Yes,50% - About half of my time,50% - About half of my time,Yes,50% - About half of my time,Senior leadership,Yes,5.0,50.0,50.0,50.0,0.0
+2021-812,Yes,Yes,Less than 10% of my time,Less than 10% of my time,Yes,Less than 10% of my time,They are about the same,No,,5.0,5.0,5.0,0.0
+2021-813,Yes,No,,,No,,They are about the same,No,,,,,
+2021-814,Yes,Yes,20%,30%,Yes,90%,They are about the same,No,,20.0,30.0,90.0,10.0
+2021-815,Yes,No,,,Yes,Less than 10% of my time,Senior leadership,Yes,15.0,,,5.0,
+2021-816,Yes,Yes,100% - All of my time,80%,Yes,50% - About half of my time,My direct manger(s),Yes,56.99999999999999,100.0,80.0,50.0,-20.0
+2021-817,No,No,,,No,,They are about the same,No,,,,,
+2021-818,Yes,No,,,Unsure,,They are about the same,No,,,,,
+2021-819,Yes,Yes,60%,80%,Yes,80%,They are about the same,Yes,20.0,60.0,80.0,80.0,20.0
+2021-820,Yes,No,,,Unsure,,Senior leadership,Yes,2.0,,,,
+2021-821,No,No,,,Yes,40%,My direct manger(s),No,,,,40.0,
+2021-822,No,Yes,Less than 10% of my time,Less than 10% of my time,Yes,50% - About half of my time,They are about the same,Yes,10.0,5.0,5.0,50.0,0.0
+2021-823,Yes,Yes,50% - About half of my time,20%,No,,They are about the same,No,,50.0,20.0,,-30.0
+2021-824,Yes,Yes,50% - About half of my time,50% - About half of my time,No,,My direct manger(s),No,,50.0,50.0,,0.0
+2021-825,Yes,No,,,No,,They are about the same,No,,,,,
+2021-826,Yes,Yes,40%,Less than 10% of my time,Yes,80%,They are about the same,No,,40.0,5.0,80.0,-35.0
+2021-827,Yes,Yes,Less than 10% of my time,40%,Yes,60%,My direct manger(s),No,,5.0,40.0,60.0,35.0
+2021-828,Yes,Yes,Less than 10% of my time,Less than 10% of my time,No,,They are about the same,No,,5.0,5.0,,0.0
+2021-829,No,Yes,Less than 10% of my time,20%,No,,They are about the same,No,,5.0,20.0,,15.0
+2021-830,Yes,Yes,Less than 10% of my time,Less than 10% of my time,Unsure,,They are about the same,No,,5.0,5.0,,0.0
+2021-831,Yes,No,,,Yes,80%,Senior leadership,Yes,30.0,,,80.0,
+2021-832,Yes,Yes,50% - About half of my time,50% - About half of my time,No,,Senior leadership,No,,50.0,50.0,,0.0
+2021-833,No,No,,,No,,They are about the same,Yes,5.0,,,,
+2021-834,Yes,Yes,50% - About half of my time,100% - All of my time,No,,They are about the same,No,,50.0,100.0,,50.0
+2021-835,Yes,No,,,No,,They are about the same,No,,,,,
+2021-836,Yes,Yes,20%,40%,No,,My direct manger(s),No,,20.0,40.0,,20.0
+2021-837,Yes,Yes,70%,20%,Unsure,,They are about the same,Yes,10.0,70.0,20.0,,-50.0
+2021-838,Yes,No,,,Yes,40%,They are about the same,Yes,2.0,,,40.0,
+2021-839,Yes,Yes,Less than 10% of my time,Less than 10% of my time,Yes,90%,My direct manger(s),No,,5.0,5.0,90.0,0.0
+2021-840,Yes,No,,,Yes,40%,They are about the same,No,,,,40.0,
+2021-841,Yes,Yes,20%,Less than 10% of my time,Yes,50% - About half of my time,They are about the same,Yes,5.0,20.0,5.0,50.0,-15.0
+2021-842,No,Yes,Less than 10% of my time,50% - About half of my time,No,,They are about the same,Yes,10.0,5.0,50.0,,45.0
+2021-843,Yes,Yes,10%,20%,Yes,60%,My direct manger(s),No,,10.0,20.0,60.0,10.0
+2021-844,Yes,No,,,Yes,90%,They are about the same,No,,,,90.0,
+2021-845,Yes,Yes,50% - About half of my time,40%,Yes,50% - About half of my time,Senior leadership,Yes,16.0,50.0,40.0,50.0,-10.0
+2021-846,Yes,Yes,Less than 10% of my time,Less than 10% of my time,Yes,40%,They are about the same,Yes,10.0,5.0,5.0,40.0,0.0
+2021-847,Yes,No,,,Yes,20%,My direct manger(s),No,,,,20.0,
+2021-848,Yes,Yes,Less than 10% of my time,Less than 10% of my time,No,,They are about the same,No,,5.0,5.0,,0.0
+2021-849,No,No,,,No,,My direct manger(s),Yes,5.0,,,,
+2021-850,Yes,Yes,Less than 10% of my time,Less than 10% of my time,Yes,Less than 10% of my time,They are about the same,Yes,2.0,5.0,5.0,5.0,0.0
+2021-851,Yes,No,,,Yes,100% - All of my time,They are about the same,Yes,20.0,,,100.0,
+2021-852,Yes,No,,,No,,Senior leadership,No,,,,,
+2021-853,No,Yes,20%,30%,Yes,50% - About half of my time,They are about the same,No,,20.0,30.0,50.0,10.0
+2021-854,Yes,Yes,40%,40%,Yes,40%,They are about the same,No,,40.0,40.0,40.0,0.0
+2021-855,Yes,Yes,Less than 10% of my time,Less than 10% of my time,Yes,20%,They are about the same,No,,5.0,5.0,20.0,0.0
+2021-856,Yes,Yes,30%,100% - All of my time,Yes,60%,My direct manger(s),Yes,10.0,30.0,100.0,60.0,70.0
+2021-857,Yes,Yes,20%,50% - About half of my time,Yes,80%,My direct manger(s),Yes,10.0,20.0,50.0,80.0,30.0
+2021-858,Yes,No,,,Unsure,,They are about the same,No,,,,,
+2021-859,Yes,Yes,20%,10%,Yes,40%,They are about the same,Yes,20.0,20.0,10.0,40.0,-10.0
+2021-860,Yes,Yes,Less than 10% of my time,Less than 10% of my time,Yes,100% - All of my time,They are about the same,No,,5.0,5.0,100.0,0.0
+2021-861,Yes,Yes,20%,20%,Yes,20%,Senior leadership,No,,20.0,20.0,20.0,0.0
+2021-862,Yes,Yes,50% - About half of my time,50% - About half of my time,Yes,50% - About half of my time,My direct manger(s),Yes,20.0,50.0,50.0,50.0,0.0
+2021-863,Yes,Yes,Less than 10% of my time,Less than 10% of my time,Yes,60%,My direct manger(s),No,,5.0,5.0,60.0,0.0
+2021-864,Yes,Yes,Less than 10% of my time,Less than 10% of my time,Yes,50% - About half of my time,They are about the same,No,,5.0,5.0,50.0,0.0
+2021-865,Yes,No,,,Yes,50% - About half of my time,They are about the same,No,,,,50.0,
+2021-866,No,Yes,90%,100% - All of my time,No,,They are about the same,No,,90.0,100.0,,10.0
+2021-867,No,No,,,No,,They are about the same,No,,,,,
+2021-868,Yes,No,,,Yes,100% - All of my time,They are about the same,No,,,,100.0,
+2021-869,Yes,No,,,Unsure,,They are about the same,Yes,1.0,,,,
+2021-870,Yes,No,,,Yes,100% - All of my time,They are about the same,Yes,10.0,,,100.0,
+2021-871,Yes,Yes,20%,20%,Unsure,,They are about the same,No,,20.0,20.0,,0.0
+2021-872,Yes,No,,,No,,Senior leadership,No,,,,,
+2021-873,No,No,,,No,,My direct manger(s),No,,,,,
+2021-874,Yes,Yes,100% - All of my time,90%,Yes,100% - All of my time,My direct manger(s),Yes,99.0,100.0,90.0,100.0,-10.0
+2021-875,No,Yes,Less than 10% of my time,Less than 10% of my time,Unsure,,They are about the same,No,,5.0,5.0,,0.0
+2021-876,Yes,Yes,40%,40%,No,,They are about the same,No,,40.0,40.0,,0.0
+2021-877,Yes,No,,,Yes,10%,They are about the same,No,,,,10.0,
+2021-878,Yes,No,,,Yes,90%,They are about the same,No,,,,90.0,
+2021-879,Yes,Yes,90%,80%,Yes,80%,My direct manger(s),Yes,35.0,90.0,80.0,80.0,-10.0
+2021-880,Yes,Yes,20%,20%,No,,They are about the same,No,,20.0,20.0,,0.0
+2021-881,Yes,No,,,No,,My direct manger(s),No,,,,,
+2021-882,Yes,Yes,100% - All of my time,90%,Yes,100% - All of my time,My direct manger(s),Yes,99.0,100.0,90.0,100.0,-10.0
+2021-883,No,Yes,70%,70%,No,,My direct manger(s),Yes,5.0,70.0,70.0,,0.0
+2021-884,No,Yes,40%,90%,Yes,60%,They are about the same,Yes,10.0,40.0,90.0,60.0,50.0
+2021-885,No,No,,,No,,My direct manger(s),Yes,5.0,,,,
+2021-886,Yes,No,,,No,,Senior leadership,No,,,,,
+2021-887,Yes,Yes,Less than 10% of my time,Less than 10% of my time,Yes,40%,They are about the same,Yes,2.0,5.0,5.0,40.0,0.0
+2021-888,Yes,Yes,20%,60%,Yes,20%,They are about the same,No,,20.0,60.0,20.0,40.0
+2021-889,Yes,Yes,Less than 10% of my time,Less than 10% of my time,No,,My direct manger(s),No,,5.0,5.0,,0.0
+2021-890,Yes,No,,,No,,They are about the same,No,,,,,
+2021-891,No,Yes,20%,20%,Yes,20%,They are about the same,No,,20.0,20.0,20.0,0.0
+2021-892,Yes,Yes,10%,Less than 10% of my time,Unsure,,They are about the same,No,,10.0,5.0,,-5.0
+2021-893,No,No,,,No,,They are about the same,No,,,,,
+2021-894,Yes,No,,,Yes,50% - About half of my time,My direct manger(s),No,,,,50.0,
+2021-895,Yes,No,,,Unsure,,Senior leadership,No,,,,,
+2021-896,No,Yes,Less than 10% of my time,Less than 10% of my time,Yes,90%,They are about the same,No,,5.0,5.0,90.0,0.0
+2021-897,No,Yes,Less than 10% of my time,Less than 10% of my time,No,,My direct manger(s),No,,5.0,5.0,,0.0
+2021-898,Yes,No,,,Yes,60%,They are about the same,No,,,,60.0,
+2021-899,No,No,,,Unsure,,They are about the same,Yes,1.0,,,,
+2021-900,Yes,Yes,10%,20%,No,,They are about the same,No,,10.0,20.0,,10.0
+2021-901,Yes,No,,,No,,They are about the same,No,,,,,
+2021-902,No,No,,,No,,They are about the same,No,,,,,
+2021-903,Yes,No,,,No,,They are about the same,Yes,5.0,,,,
+2021-904,Yes,Yes,50% - About half of my time,50% - About half of my time,No,,My direct manger(s),No,,50.0,50.0,,0.0
+2021-905,Yes,No,,,Unsure,,They are about the same,No,,,,,
+2021-906,Yes,Yes,90%,90%,Yes,80%,They are about the same,No,,90.0,90.0,80.0,0.0
+2021-907,No,Yes,Less than 10% of my time,30%,Yes,100% - All of my time,My direct manger(s),No,,5.0,30.0,100.0,25.0
+2021-908,Yes,No,,,No,,They are about the same,No,,,,,
+2021-909,No,Yes,10%,10%,No,,They are about the same,Yes,5.0,10.0,10.0,,0.0
+2021-910,Yes,Yes,10%,10%,No,,They are about the same,Yes,10.0,10.0,10.0,,0.0
+2021-911,No,No,,,No,,They are about the same,No,,,,,
+2021-912,Yes,Yes,50% - About half of my time,50% - About half of my time,Yes,50% - About half of my time,They are about the same,No,,50.0,50.0,50.0,0.0
+2021-913,Yes,No,,,No,,My direct manger(s),No,,,,,
+2021-914,No,Yes,30%,20%,Yes,30%,They are about the same,No,,30.0,20.0,30.0,-10.0
+2021-915,Yes,No,,,No,,They are about the same,Yes,10.0,,,,
+2021-916,Yes,Yes,40%,70%,Yes,60%,Senior leadership,Yes,1.0,40.0,70.0,60.0,30.0
+2021-917,Yes,No,,,No,,They are about the same,No,,,,,
+2021-918,No,Yes,Less than 10% of my time,10%,Yes,100% - All of my time,They are about the same,No,,5.0,10.0,100.0,5.0
+2021-919,Yes,Yes,100% - All of my time,70%,Unsure,,They are about the same,No,,100.0,70.0,,-30.0
+2021-920,Yes,Yes,50% - About half of my time,60%,Unsure,,They are about the same,No,,50.0,60.0,,10.0
+2021-921,No,Yes,80%,50% - About half of my time,No,,They are about the same,No,,80.0,50.0,,-30.0
+2021-922,No,Yes,100% - All of my time,100% - All of my time,No,,They are about the same,No,,100.0,100.0,,0.0
+2021-923,No,No,,,Yes,100% - All of my time,Senior leadership,Yes,10.0,,,100.0,
+2021-924,Yes,No,,,No,,They are about the same,No,,,,,
+2021-925,Yes,Yes,Less than 10% of my time,20%,Yes,100% - All of my time,They are about the same,No,,5.0,20.0,100.0,15.0
+2021-926,No,Yes,90%,50% - About half of my time,No,,They are about the same,Yes,6.0,90.0,50.0,,-40.0
+2021-927,Yes,Yes,50% - About half of my time,100% - All of my time,No,,Senior leadership,No,,50.0,100.0,,50.0
+2021-928,Yes,No,,,No,,Senior leadership,No,,,,,
+2021-929,Yes,Yes,60%,50% - About half of my time,Yes,50% - About half of my time,Senior leadership,No,,60.0,50.0,50.0,-10.0
+2021-930,Yes,Yes,Less than 10% of my time,Less than 10% of my time,Yes,40%,They are about the same,No,,5.0,5.0,40.0,0.0
+2021-931,Yes,Yes,Less than 10% of my time,Less than 10% of my time,No,,They are about the same,No,,5.0,5.0,,0.0
+2021-932,No,No,,,No,,My direct manger(s),No,,,,,
+2021-933,Yes,Yes,50% - About half of my time,20%,Yes,50% - About half of my time,My direct manger(s),No,,50.0,20.0,50.0,-30.0
+2021-934,Yes,No,,,Yes,80%,They are about the same,No,,,,80.0,
+2021-935,Yes,Yes,20%,Less than 10% of my time,No,,They are about the same,No,,20.0,5.0,,-15.0
+2021-936,Yes,Yes,Less than 10% of my time,40%,No,,They are about the same,Yes,10.0,5.0,40.0,,35.0
+2021-937,No,No,,,Yes,100% - All of my time,They are about the same,Yes,10.0,,,100.0,
+2021-938,No,Yes,Less than 10% of my time,90%,No,,Senior leadership,No,,5.0,90.0,,85.0
+2021-939,Yes,No,,,Yes,90%,They are about the same,No,,,,90.0,
+2021-940,Yes,Yes,Less than 10% of my time,Less than 10% of my time,No,,They are about the same,No,,5.0,5.0,,0.0
+2021-941,Yes,No,,,Yes,60%,My direct manger(s),No,,,,60.0,
+2021-942,Yes,No,,,Yes,80%,They are about the same,No,,,,80.0,
+2021-943,Yes,No,,,Yes,60%,They are about the same,No,,,,60.0,
+2021-944,Yes,Yes,Less than 10% of my time,10%,No,,They are about the same,No,,5.0,10.0,,5.0
+2021-945,Yes,Yes,10%,10%,No,,They are about the same,No,,10.0,10.0,,0.0
+2021-946,No,No,,,No,,My direct manger(s),No,,,,,
+2021-947,Yes,No,,,No,,They are about the same,No,,,,,
+2021-948,Yes,Yes,20%,10%,Yes,30%,They are about the same,Yes,20.0,20.0,10.0,30.0,-10.0
+2021-949,Yes,No,,,Unsure,,Senior leadership,No,,,,,
+2021-950,Yes,No,,,Yes,40%,They are about the same,No,,,,40.0,
+2021-951,Yes,No,,,No,,They are about the same,No,,,,,
+2021-952,Yes,Yes,10%,10%,Yes,10%,My direct manger(s),Yes,10.0,10.0,10.0,10.0,0.0
+2021-953,Yes,Yes,Less than 10% of my time,20%,No,,Senior leadership,Yes,10.0,5.0,20.0,,15.0
+2021-954,No,No,,,Unsure,,Senior leadership,No,,,,,
+2021-955,Yes,No,,,No,,Senior leadership,Yes,12.0,,,,
+2021-956,Yes,Yes,100% - All of my time,50% - About half of my time,Yes,60%,My direct manger(s),No,,100.0,50.0,60.0,-50.0
+2021-957,No,Yes,Less than 10% of my time,Less than 10% of my time,Yes,40%,My direct manger(s),No,,5.0,5.0,40.0,0.0
+2021-958,No,No,,,No,,They are about the same,No,,,,,
+2021-959,No,No,,,Yes,100% - All of my time,They are about the same,Yes,15.0,,,100.0,
+2021-960,Yes,No,,,No,,They are about the same,No,,,,,
+2021-961,Yes,Yes,70%,70%,Yes,80%,Senior leadership,No,,70.0,70.0,80.0,0.0
+2021-962,Yes,Yes,50% - About half of my time,50% - About half of my time,Yes,50% - About half of my time,They are about the same,No,,50.0,50.0,50.0,0.0
+2021-963,Yes,Yes,30%,20%,Yes,10%,They are about the same,No,,30.0,20.0,10.0,-10.0
+2021-964,Yes,Yes,20%,Less than 10% of my time,Yes,10%,They are about the same,Yes,5.0,20.0,5.0,10.0,-15.0
+2021-965,Yes,Yes,60%,60%,Yes,60%,They are about the same,No,,60.0,60.0,60.0,0.0
+2021-966,Yes,Yes,80%,100% - All of my time,No,,They are about the same,Yes,99.0,80.0,100.0,,20.0
+2021-967,Yes,Yes,Less than 10% of my time,50% - About half of my time,Yes,Less than 10% of my time,My direct manger(s),No,,5.0,50.0,5.0,45.0
+2021-968,Yes,No,,,No,,They are about the same,No,,,,,
+2021-969,Yes,Yes,Less than 10% of my time,50% - About half of my time,Yes,100% - All of my time,Senior leadership,No,,5.0,50.0,100.0,45.0
+2021-970,No,Yes,Less than 10% of my time,Less than 10% of my time,No,,They are about the same,No,,5.0,5.0,,0.0
+2021-971,No,Yes,50% - About half of my time,50% - About half of my time,Unsure,,They are about the same,No,,50.0,50.0,,0.0
+2021-972,Yes,Yes,50% - About half of my time,20%,Yes,30%,Senior leadership,Yes,5.0,50.0,20.0,30.0,-30.0
+2021-973,Yes,Yes,30%,30%,Yes,30%,Senior leadership,Yes,10.0,30.0,30.0,30.0,0.0
+2021-974,Yes,Yes,90%,90%,Yes,90%,My direct manger(s),Yes,90.0,90.0,90.0,90.0,0.0
+2021-975,No,No,,,Unsure,,They are about the same,No,,,,,
+2021-976,Yes,Yes,10%,50% - About half of my time,Yes,90%,My direct manger(s),No,,10.0,50.0,90.0,40.0
+2021-977,Yes,Yes,60%,80%,Yes,30%,My direct manger(s),Yes,20.0,60.0,80.0,30.0,20.0
+2021-978,Yes,Yes,10%,10%,Yes,90%,They are about the same,No,,10.0,10.0,90.0,0.0
+2021-979,Yes,No,,,No,,They are about the same,No,,,,,
+2021-980,No,No,,,Unsure,,They are about the same,No,,,,,
+2021-981,Yes,No,,,Yes,60%,They are about the same,No,,,,60.0,
+2021-982,Yes,No,,,No,,They are about the same,No,,,,,
+2021-983,Yes,Yes,Less than 10% of my time,Less than 10% of my time,No,,They are about the same,No,,5.0,5.0,,0.0
+2021-984,Yes,No,,,Yes,50% - About half of my time,Senior leadership,No,,,,50.0,
+2021-985,Yes,Yes,50% - About half of my time,Less than 10% of my time,Yes,80%,They are about the same,No,,50.0,5.0,80.0,-45.0
+2021-986,Yes,Yes,Less than 10% of my time,Less than 10% of my time,Unsure,,They are about the same,No,,5.0,5.0,,0.0
+2021-987,Yes,No,,,No,,They are about the same,Yes,5.0,,,,
+2021-988,Yes,No,,,Unsure,,They are about the same,No,,,,,
+2021-989,No,Yes,10%,Less than 10% of my time,Unsure,,My direct manger(s),No,,10.0,5.0,,-5.0
+2021-990,Yes,No,,,No,,My direct manger(s),No,,,,,
+2021-991,Yes,Yes,10%,20%,No,,My direct manger(s),No,,10.0,20.0,,10.0
+2021-992,Yes,No,,,Yes,100% - All of my time,They are about the same,No,,,,100.0,
+2021-993,No,No,,,No,,They are about the same,No,,,,,
+2021-994,Yes,Yes,10%,20%,Yes,40%,They are about the same,Yes,10.0,10.0,20.0,40.0,10.0
+2021-995,Yes,Yes,10%,Less than 10% of my time,Yes,80%,They are about the same,No,,10.0,5.0,80.0,-5.0
+2021-996,Yes,Yes,Less than 10% of my time,Less than 10% of my time,Yes,90%,They are about the same,No,,5.0,5.0,90.0,0.0
+2021-997,Yes,Yes,80%,80%,Yes,80%,Senior leadership,Yes,40.0,80.0,80.0,80.0,0.0
+2021-998,Yes,No,,,Yes,80%,My direct manger(s),No,,,,80.0,
+2021-999,No,Yes,20%,10%,Unsure,,My direct manger(s),Yes,64.0,20.0,10.0,,-10.0
+2021-1000,No,Yes,Less than 10% of my time,Less than 10% of my time,Yes,100% - All of my time,They are about the same,No,,5.0,5.0,100.0,0.0
+2021-1001,Yes,No,,,Unsure,,My direct manger(s),No,,,,,
+2021-1002,No,No,,,No,,They are about the same,No,,,,,
+2021-1003,Yes,Yes,Less than 10% of my time,Less than 10% of my time,Yes,30%,They are about the same,No,,5.0,5.0,30.0,0.0
+2021-1004,Yes,No,,,No,,They are about the same,No,,,,,
+2021-1005,No,Yes,Less than 10% of my time,Less than 10% of my time,Yes,100% - All of my time,My direct manger(s),No,,5.0,5.0,100.0,0.0
+2021-1006,Yes,No,,,Yes,50% - About half of my time,They are about the same,No,,,,50.0,
+2021-1007,Yes,Yes,Less than 10% of my time,Less than 10% of my time,Yes,30%,They are about the same,Yes,3.0,5.0,5.0,30.0,0.0
+2021-1008,Yes,Yes,30%,10%,Yes,20%,They are about the same,No,,30.0,10.0,20.0,-20.0
+2021-1009,Yes,No,,,No,,They are about the same,Yes,2.0,,,,
+2021-1010,Yes,Yes,10%,10%,Yes,20%,They are about the same,Yes,5.0,10.0,10.0,20.0,0.0
+2021-1011,Yes,No,,,Yes,50% - About half of my time,They are about the same,Yes,5.0,,,50.0,
+2021-1012,No,Yes,10%,Less than 10% of my time,No,,Senior leadership,No,,10.0,5.0,,-5.0
+2021-1013,Yes,Yes,Less than 10% of my time,Less than 10% of my time,No,,They are about the same,No,,5.0,5.0,,0.0
+2021-1014,No,Yes,Less than 10% of my time,50% - About half of my time,Unsure,,They are about the same,Yes,20.0,5.0,50.0,,45.0
+2021-1015,Yes,No,,,Yes,20%,They are about the same,No,,,,20.0,
+2021-1016,No,No,,,No,,They are about the same,No,,,,,
+2021-1017,Yes,Yes,70%,40%,Yes,50% - About half of my time,My direct manger(s),Yes,56.00000000000001,70.0,40.0,50.0,-30.0
+2021-1018,Yes,Yes,Less than 10% of my time,Less than 10% of my time,Unsure,,My direct manger(s),Yes,15.0,5.0,5.0,,0.0
+2021-1019,Yes,No,,,No,,They are about the same,No,,,,,
+2021-1020,Yes,Yes,100% - All of my time,20%,No,,They are about the same,No,,100.0,20.0,,-80.0
+2021-1021,Yes,Yes,40%,40%,Yes,20%,They are about the same,No,,40.0,40.0,20.0,0.0
+2021-1022,Yes,Yes,70%,100% - All of my time,Yes,100% - All of my time,My direct manger(s),Yes,15.0,70.0,100.0,100.0,30.0
+2021-1023,Yes,Yes,30%,10%,Yes,30%,They are about the same,Yes,20.0,30.0,10.0,30.0,-20.0
+2021-1024,Yes,No,,,Unsure,,They are about the same,No,,,,,
+2021-1025,No,Yes,20%,80%,No,,They are about the same,No,,20.0,80.0,,60.0
+2021-1026,No,No,,,Yes,20%,They are about the same,No,,,,20.0,
+2021-1027,Yes,Yes,Less than 10% of my time,Less than 10% of my time,Yes,90%,They are about the same,No,,5.0,5.0,90.0,0.0
+2021-1028,No,Yes,Less than 10% of my time,40%,No,,They are about the same,No,,5.0,40.0,,35.0
+2021-1029,Yes,No,,,Unsure,,They are about the same,No,,,,,
+2021-1030,Yes,Yes,30%,70%,Yes,20%,They are about the same,No,,30.0,70.0,20.0,40.0
+2021-1031,Yes,No,,,No,,They are about the same,No,,,,,
+2021-1032,No,No,,,No,,They are about the same,No,,,,,
+2021-1033,Yes,No,,,No,,Senior leadership,No,,,,,
+2021-1034,Yes,No,,,Unsure,,They are about the same,No,,,,,
+2021-1035,Yes,Yes,Less than 10% of my time,Less than 10% of my time,No,,Senior leadership,No,,5.0,5.0,,0.0
+2021-1036,Yes,No,,,Yes,100% - All of my time,My direct manger(s),No,,,,100.0,
+2021-1037,Yes,Yes,Less than 10% of my time,Less than 10% of my time,Unsure,,They are about the same,No,,5.0,5.0,,0.0
+2021-1038,No,Yes,Less than 10% of my time,Less than 10% of my time,No,,They are about the same,No,,5.0,5.0,,0.0
+2021-1039,Yes,Yes,Less than 10% of my time,Less than 10% of my time,No,,They are about the same,No,,5.0,5.0,,0.0
+2021-1040,Yes,No,,,Unsure,,They are about the same,No,,,,,
+2021-1041,Yes,No,,,No,,They are about the same,Yes,5.0,,,,
+2021-1042,Yes,Yes,50% - About half of my time,100% - All of my time,Yes,50% - About half of my time,They are about the same,Yes,10.0,50.0,100.0,50.0,50.0
+2021-1043,Yes,Yes,10%,Less than 10% of my time,No,,My direct manger(s),No,,10.0,5.0,,-5.0
+2021-1044,Yes,Yes,10%,40%,Yes,100% - All of my time,They are about the same,No,,10.0,40.0,100.0,30.0
+2021-1045,Yes,No,,,No,,They are about the same,No,,,,,
+2021-1046,Yes,No,,,Yes,20%,They are about the same,No,,,,20.0,
+2021-1047,No,Yes,50% - About half of my time,50% - About half of my time,Unsure,,They are about the same,No,,50.0,50.0,,0.0
+2021-1048,No,No,,,Yes,20%,They are about the same,No,,,,20.0,
+2021-1049,Yes,Yes,Less than 10% of my time,30%,No,,My direct manger(s),No,,5.0,30.0,,25.0
+2021-1050,Yes,No,,,No,,Senior leadership,No,,,,,
+2021-1051,Yes,Yes,30%,50% - About half of my time,Yes,100% - All of my time,My direct manger(s),Yes,10.0,30.0,50.0,100.0,20.0
+2021-1052,Yes,Yes,50% - About half of my time,50% - About half of my time,Yes,50% - About half of my time,My direct manger(s),Yes,10.0,50.0,50.0,50.0,0.0
+2021-1053,Yes,Yes,100% - All of my time,80%,Yes,50% - About half of my time,My direct manger(s),Yes,10.0,100.0,80.0,50.0,-20.0
+2021-1054,Yes,Yes,Less than 10% of my time,Less than 10% of my time,Yes,50% - About half of my time,My direct manger(s),No,,5.0,5.0,50.0,0.0
+2021-1055,No,Yes,Less than 10% of my time,Less than 10% of my time,No,,Senior leadership,No,,5.0,5.0,,0.0
+2021-1056,Yes,Yes,40%,50% - About half of my time,Yes,60%,My direct manger(s),No,,40.0,50.0,60.0,10.0
+2021-1057,Yes,Yes,Less than 10% of my time,50% - About half of my time,No,,They are about the same,No,,5.0,50.0,,45.0
+2021-1058,Yes,No,,,Yes,50% - About half of my time,They are about the same,No,,,,50.0,
+2021-1059,Yes,Yes,50% - About half of my time,80%,No,,My direct manger(s),No,,50.0,80.0,,30.0
+2021-1060,Yes,Yes,60%,40%,Yes,40%,My direct manger(s),Yes,43.0,60.0,40.0,40.0,-20.0
+2021-1061,Yes,Yes,40%,50% - About half of my time,Yes,60%,Senior leadership,No,,40.0,50.0,60.0,10.0
+2021-1062,Yes,Yes,80%,80%,No,,They are about the same,Yes,5.0,80.0,80.0,,0.0
+2021-1063,Yes,Yes,70%,50% - About half of my time,Unsure,,They are about the same,No,,70.0,50.0,,-20.0
+2021-1064,Yes,Yes,50% - About half of my time,50% - About half of my time,Yes,Less than 10% of my time,Senior leadership,Yes,50.0,50.0,50.0,5.0,0.0
+2021-1065,Yes,Yes,Less than 10% of my time,Less than 10% of my time,Yes,50% - About half of my time,My direct manger(s),No,,5.0,5.0,50.0,0.0
+2021-1066,Yes,Yes,30%,50% - About half of my time,Yes,100% - All of my time,They are about the same,No,,30.0,50.0,100.0,20.0
+2021-1067,No,Yes,Less than 10% of my time,100% - All of my time,No,,They are about the same,Yes,1.0,5.0,100.0,,95.0
+2021-1068,Yes,No,,,No,,They are about the same,No,,,,,
+2021-1069,Yes,Yes,Less than 10% of my time,Less than 10% of my time,Unsure,,They are about the same,No,,5.0,5.0,,0.0
+2021-1070,No,Yes,20%,80%,Unsure,,They are about the same,Yes,10.0,20.0,80.0,,60.0
+2021-1071,Yes,No,,,Yes,60%,They are about the same,No,,,,60.0,
+2021-1072,Yes,Yes,100% - All of my time,100% - All of my time,No,,They are about the same,No,,100.0,100.0,,0.0
+2021-1073,No,No,,,Yes,Less than 10% of my time,My direct manger(s),No,,,,5.0,
+2021-1074,Yes,No,,,No,,They are about the same,No,,,,,
+2021-1075,Yes,No,,,No,,They are about the same,No,,,,,
+2021-1076,No,No,,,Yes,100% - All of my time,They are about the same,No,,,,100.0,
+2021-1077,No,No,,,Yes,10%,They are about the same,No,,,,10.0,
+2021-1078,Yes,Yes,Less than 10% of my time,Less than 10% of my time,Yes,Less than 10% of my time,My direct manger(s),No,,5.0,5.0,5.0,0.0
+2021-1079,Yes,Yes,30%,30%,Yes,30%,They are about the same,No,,30.0,30.0,30.0,0.0
+2021-1080,Yes,No,,,No,,They are about the same,No,,,,,
+2021-1081,No,Yes,Less than 10% of my time,Less than 10% of my time,No,,They are about the same,No,,5.0,5.0,,0.0
+2021-1082,Yes,No,,,No,,They are about the same,No,,,,,
+2021-1083,Yes,No,,,Yes,60%,My direct manger(s),No,,,,60.0,
+2021-1084,Yes,No,,,Yes,100% - All of my time,They are about the same,No,,,,100.0,
+2021-1085,No,Yes,Less than 10% of my time,Less than 10% of my time,Yes,90%,They are about the same,No,,5.0,5.0,90.0,0.0
+2021-1086,Yes,Yes,20%,40%,Yes,20%,My direct manger(s),Yes,20.0,20.0,40.0,20.0,20.0
+2021-1087,Yes,No,,,Yes,90%,They are about the same,Yes,1.0,,,90.0,
+2021-1088,Yes,Yes,80%,80%,No,,They are about the same,No,,80.0,80.0,,0.0
+2021-1089,Yes,No,,,Yes,70%,They are about the same,No,,,,70.0,
+2021-1090,Yes,Yes,90%,90%,No,,Senior leadership,No,,90.0,90.0,,0.0
+2021-1091,No,Yes,10%,Less than 10% of my time,No,,They are about the same,No,,10.0,5.0,,-5.0
+2021-1092,Yes,Yes,50% - About half of my time,50% - About half of my time,Yes,100% - All of my time,My direct manger(s),No,,50.0,50.0,100.0,0.0
+2021-1093,No,No,,,No,,They are about the same,No,,,,,
+2021-1094,No,Yes,30%,50% - About half of my time,No,,My direct manger(s),No,,30.0,50.0,,20.0
+2021-1095,Yes,No,,,Yes,50% - About half of my time,They are about the same,No,,,,50.0,
+2021-1096,Yes,Yes,20%,30%,Yes,80%,Senior leadership,Yes,30.0,20.0,30.0,80.0,10.0
+2021-1097,Yes,Yes,20%,10%,Yes,30%,They are about the same,Yes,15.0,20.0,10.0,30.0,-10.0
+2021-1098,No,No,,,Unsure,,Senior leadership,No,,,,,
+2021-1099,Yes,Yes,50% - About half of my time,50% - About half of my time,Yes,60%,Senior leadership,Yes,13.0,50.0,50.0,60.0,0.0
+2021-1100,Yes,No,,,No,,They are about the same,No,,,,,
+2021-1101,No,Yes,100% - All of my time,100% - All of my time,No,,My direct manger(s),Yes,20.0,100.0,100.0,,0.0
+2021-1102,Yes,Yes,Less than 10% of my time,10%,No,,My direct manger(s),No,,5.0,10.0,,5.0
+2021-1103,Yes,No,,,Unsure,,They are about the same,No,,,,,
+2021-1104,No,Yes,Less than 10% of my time,Less than 10% of my time,No,,My direct manger(s),No,,5.0,5.0,,0.0
+2021-1105,No,Yes,10%,60%,No,,They are about the same,Yes,10.0,10.0,60.0,,50.0
+2021-1106,Yes,Yes,70%,80%,No,,My direct manger(s),No,,70.0,80.0,,10.0
+2021-1107,No,Yes,Less than 10% of my time,Less than 10% of my time,Unsure,,My direct manger(s),No,,5.0,5.0,,0.0
+2021-1108,Yes,Yes,10%,20%,No,,Senior leadership,Yes,5.0,10.0,20.0,,10.0
+2021-1109,No,No,,,No,,They are about the same,Yes,5.0,,,,
+2021-1110,Yes,Yes,40%,70%,Yes,40%,My direct manger(s),Yes,20.0,40.0,70.0,40.0,30.0
+2021-1111,Yes,No,,,No,,They are about the same,No,,,,,
+2021-1112,Yes,No,,,No,,My direct manger(s),No,,,,,
+2021-1113,Yes,No,,,Unsure,,They are about the same,No,,,,,
+2021-1114,Yes,Yes,50% - About half of my time,50% - About half of my time,Yes,50% - About half of my time,They are about the same,Yes,20.0,50.0,50.0,50.0,0.0
+2021-1115,Yes,No,,,Unsure,,They are about the same,No,,,,,
+2021-1116,Yes,No,,,No,,They are about the same,No,,,,,
+2021-1117,Yes,No,,,No,,They are about the same,No,,,,,
+2021-1118,Yes,Yes,Less than 10% of my time,20%,No,,My direct manger(s),Yes,60.0,5.0,20.0,,15.0
+2021-1119,Yes,Yes,Less than 10% of my time,Less than 10% of my time,Yes,50% - About half of my time,They are about the same,No,,5.0,5.0,50.0,0.0
+2021-1120,No,No,,,Unsure,,My direct manger(s),No,,,,,
+2021-1121,Yes,Yes,10%,Less than 10% of my time,Yes,10%,My direct manger(s),No,,10.0,5.0,10.0,-5.0
+2021-1122,Yes,Yes,30%,30%,Yes,30%,My direct manger(s),No,,30.0,30.0,30.0,0.0
+2021-1123,No,Yes,10%,20%,No,,My direct manger(s),No,,10.0,20.0,,10.0
+2021-1124,No,Yes,Less than 10% of my time,30%,Yes,80%,My direct manger(s),Yes,2.0,5.0,30.0,80.0,25.0
+2021-1125,Yes,No,,,No,,They are about the same,No,,,,,
+2021-1126,Yes,Yes,50% - About half of my time,50% - About half of my time,Yes,50% - About half of my time,My direct manger(s),Yes,20.0,50.0,50.0,50.0,0.0
+2021-1127,Yes,No,,,Yes,90%,Senior leadership,No,,,,90.0,
+2021-1128,Yes,Yes,40%,30%,Yes,30%,My direct manger(s),Yes,10.0,40.0,30.0,30.0,-10.0
+2021-1129,Yes,No,,,No,,My direct manger(s),Yes,10.0,,,,
+2021-1130,Yes,Yes,10%,10%,Yes,90%,They are about the same,No,,10.0,10.0,90.0,0.0
+2021-1131,Yes,No,,,No,,Senior leadership,No,,,,,
+2021-1132,No,No,,,No,,My direct manger(s),No,,,,,
+2021-1133,No,Yes,50% - About half of my time,50% - About half of my time,No,,Senior leadership,Yes,1.0,50.0,50.0,,0.0
+2021-1134,Yes,Yes,Less than 10% of my time,Less than 10% of my time,No,,They are about the same,No,,5.0,5.0,,0.0
+2021-1135,Yes,No,,,Unsure,,They are about the same,No,,,,,
+2021-1136,Yes,Yes,70%,80%,No,,Senior leadership,No,,70.0,80.0,,10.0
+2021-1137,No,No,,,No,,They are about the same,No,,,,,
+2021-1138,Yes,No,,,No,,They are about the same,No,,,,,
+2021-1139,Yes,Yes,30%,10%,Yes,30%,Senior leadership,Yes,20.0,30.0,10.0,30.0,-20.0
+2021-1140,Yes,No,,,No,,They are about the same,No,,,,,
+2021-1141,Yes,No,,,No,,They are about the same,No,,,,,
+2021-1142,No,Yes,10%,10%,Yes,90%,They are about the same,No,,10.0,10.0,90.0,0.0
+2021-1143,Yes,Yes,60%,50% - About half of my time,Yes,40%,They are about the same,No,,60.0,50.0,40.0,-10.0
+2021-1144,Yes,No,,,Yes,60%,My direct manger(s),Yes,5.0,,,60.0,
+2021-1145,Yes,Yes,20%,Less than 10% of my time,No,,Senior leadership,Yes,5.0,20.0,5.0,,-15.0
+2021-1146,Yes,Yes,Less than 10% of my time,20%,Yes,80%,Senior leadership,No,,5.0,20.0,80.0,15.0
+2021-1147,Yes,Yes,Less than 10% of my time,Less than 10% of my time,Unsure,,Senior leadership,No,,5.0,5.0,,0.0
+2021-1148,Yes,Yes,70%,100% - All of my time,Yes,20%,They are about the same,Yes,20.0,70.0,100.0,20.0,30.0
+2021-1149,Yes,Yes,50% - About half of my time,50% - About half of my time,Unsure,,They are about the same,Yes,50.0,50.0,50.0,,0.0
+2021-1150,Yes,Yes,30%,50% - About half of my time,Yes,50% - About half of my time,They are about the same,Yes,2.0,30.0,50.0,50.0,20.0
+2021-1151,Yes,No,,,Yes,60%,My direct manger(s),No,,,,60.0,
+2021-1152,Yes,Yes,60%,90%,Yes,90%,My direct manger(s),Yes,70.0,60.0,90.0,90.0,30.0
+2021-1153,Yes,Yes,Less than 10% of my time,Less than 10% of my time,Yes,40%,They are about the same,No,,5.0,5.0,40.0,0.0
+2021-1154,No,No,,,Yes,Less than 10% of my time,My direct manger(s),No,,,,5.0,
+2021-1155,Yes,Yes,90%,90%,Yes,80%,Senior leadership,No,,90.0,90.0,80.0,0.0
+2021-1156,Yes,Yes,40%,40%,Yes,40%,My direct manger(s),Yes,40.0,40.0,40.0,40.0,0.0
+2021-1157,Yes,Yes,20%,50% - About half of my time,No,,They are about the same,Yes,15.0,20.0,50.0,,30.0
+2021-1158,Yes,Yes,20%,20%,Yes,40%,They are about the same,Yes,20.0,20.0,20.0,40.0,0.0
+2021-1159,Yes,No,,,Yes,40%,They are about the same,No,,,,40.0,
+2021-1160,Yes,No,,,No,,They are about the same,No,,,,,
+2021-1161,Yes,Yes,10%,50% - About half of my time,Yes,50% - About half of my time,They are about the same,Yes,10.0,10.0,50.0,50.0,40.0
+2021-1162,Yes,Yes,90%,90%,Yes,10%,They are about the same,Yes,5.0,90.0,90.0,10.0,0.0
+2021-1163,Yes,No,,,Yes,50% - About half of my time,They are about the same,No,,,,50.0,
+2021-1164,Yes,Yes,80%,60%,Yes,40%,My direct manger(s),No,,80.0,60.0,40.0,-20.0
+2021-1165,Yes,No,,,Unsure,,They are about the same,No,,,,,
+2021-1166,No,No,,,Unsure,,They are about the same,No,,,,,
+2021-1167,Yes,No,,,No,,Senior leadership,No,,,,,
+2021-1168,Yes,Yes,20%,20%,No,,My direct manger(s),No,,20.0,20.0,,0.0
+2021-1169,No,No,,,No,,They are about the same,Yes,5.0,,,,
+2021-1170,Yes,No,,,No,,My direct manger(s),No,,,,,
+2021-1171,Yes,No,,,Yes,90%,My direct manger(s),No,,,,90.0,
+2021-1172,No,Yes,50% - About half of my time,50% - About half of my time,Unsure,,Senior leadership,No,,50.0,50.0,,0.0
+2021-1173,Yes,Yes,30%,20%,Yes,20%,My direct manger(s),Yes,30.0,30.0,20.0,20.0,-10.0
+2021-1174,Yes,No,,,Unsure,,They are about the same,No,,,,,
+2021-1175,Yes,Yes,50% - About half of my time,70%,Unsure,,They are about the same,No,,50.0,70.0,,20.0
+2021-1176,Yes,No,,,No,,They are about the same,No,,,,,
+2021-1177,Yes,Yes,20%,30%,Yes,30%,Senior leadership,Yes,30.0,20.0,30.0,30.0,10.0
+2021-1178,No,Yes,10%,Less than 10% of my time,Unsure,,My direct manger(s),Yes,10.0,10.0,5.0,,-5.0
+2021-1179,Yes,Yes,20%,50% - About half of my time,Yes,70%,My direct manger(s),Yes,5.0,20.0,50.0,70.0,30.0
+2021-1180,Yes,Yes,90%,100% - All of my time,No,,They are about the same,No,,90.0,100.0,,10.0
+2021-1181,Yes,Yes,10%,Less than 10% of my time,Yes,60%,My direct manger(s),No,,10.0,5.0,60.0,-5.0
+2021-1182,Yes,Yes,20%,10%,Yes,30%,They are about the same,Yes,15.0,20.0,10.0,30.0,-10.0
+2021-1183,Yes,Yes,20%,Less than 10% of my time,Yes,20%,My direct manger(s),Yes,1.0,20.0,5.0,20.0,-15.0
+2021-1184,Yes,Yes,Less than 10% of my time,Less than 10% of my time,Yes,50% - About half of my time,Senior leadership,No,,5.0,5.0,50.0,0.0
+2021-1185,Yes,Yes,80%,60%,Yes,30%,My direct manger(s),Yes,23.0,80.0,60.0,30.0,-20.0
+2021-1186,Yes,Yes,Less than 10% of my time,Less than 10% of my time,Yes,Less than 10% of my time,They are about the same,No,,5.0,5.0,5.0,0.0
+2021-1187,Yes,Yes,Less than 10% of my time,Less than 10% of my time,Yes,60%,They are about the same,No,,5.0,5.0,60.0,0.0
+2021-1188,Yes,Yes,50% - About half of my time,20%,Yes,100% - All of my time,My direct manger(s),No,,50.0,20.0,100.0,-30.0
+2021-1189,No,Yes,Less than 10% of my time,Less than 10% of my time,No,,They are about the same,No,,5.0,5.0,,0.0
+2021-1190,Yes,Yes,50% - About half of my time,50% - About half of my time,Yes,50% - About half of my time,Senior leadership,Yes,20.0,50.0,50.0,50.0,0.0
+2021-1191,Yes,Yes,Less than 10% of my time,Less than 10% of my time,Unsure,,They are about the same,No,,5.0,5.0,,0.0
+2021-1192,Yes,Yes,40%,70%,Unsure,,They are about the same,Yes,2.0,40.0,70.0,,30.0
+2021-1193,Yes,Yes,30%,20%,Yes,20%,My direct manger(s),Yes,60.0,30.0,20.0,20.0,-10.0
+2021-1194,Yes,Yes,100% - All of my time,90%,Yes,90%,My direct manger(s),Yes,10.0,100.0,90.0,90.0,-10.0
+2021-1195,Yes,No,,,Yes,100% - All of my time,They are about the same,No,,,,100.0,
+2021-1196,Yes,No,,,No,,They are about the same,No,,,,,
+2021-1197,Yes,Yes,30%,30%,Yes,20%,My direct manger(s),No,,30.0,30.0,20.0,0.0
+2021-1198,Yes,Yes,Less than 10% of my time,Less than 10% of my time,Yes,90%,They are about the same,Yes,10.0,5.0,5.0,90.0,0.0
+2021-1199,Yes,Yes,60%,60%,No,,Senior leadership,No,,60.0,60.0,,0.0
+2021-1200,Yes,Yes,50% - About half of my time,Less than 10% of my time,Yes,40%,Senior leadership,No,,50.0,5.0,40.0,-45.0
+2021-1201,Yes,Yes,50% - About half of my time,40%,Yes,20%,Senior leadership,Yes,89.0,50.0,40.0,20.0,-10.0
+2021-1202,Yes,Yes,40%,20%,Yes,50% - About half of my time,They are about the same,Yes,10.0,40.0,20.0,50.0,-20.0
+2021-1203,No,No,,,Unsure,,They are about the same,Yes,10.0,,,,
+2021-1204,Yes,Yes,60%,60%,Unsure,,My direct manger(s),No,,60.0,60.0,,0.0
+2021-1205,No,No,,,No,,They are about the same,Yes,40.0,,,,
+2021-1206,Yes,No,,,Yes,20%,Senior leadership,Yes,80.0,,,20.0,
+2021-1207,Yes,No,,,Yes,100% - All of my time,They are about the same,No,,,,100.0,
+2021-1208,No,No,,,No,,They are about the same,No,,,,,
+2021-1209,Yes,Yes,90%,80%,No,,Senior leadership,No,,90.0,80.0,,-10.0
+2021-1210,Yes,Yes,70%,80%,No,,Senior leadership,No,,70.0,80.0,,10.0
+2021-1211,Yes,Yes,60%,70%,No,,My direct manger(s),No,,60.0,70.0,,10.0
+2021-1212,No,Yes,100% - All of my time,100% - All of my time,Yes,70%,They are about the same,No,,100.0,100.0,70.0,0.0
+2021-1213,No,No,,,No,,They are about the same,Yes,10.0,,,,
+2021-1214,Yes,Yes,Less than 10% of my time,Less than 10% of my time,Yes,60%,They are about the same,No,,5.0,5.0,60.0,0.0
+2021-1215,Yes,Yes,30%,20%,No,,My direct manger(s),No,,30.0,20.0,,-10.0
+2021-1216,Yes,Yes,20%,50% - About half of my time,No,,Senior leadership,Yes,20.0,20.0,50.0,,30.0
+2021-1217,Yes,Yes,Less than 10% of my time,Less than 10% of my time,Yes,20%,They are about the same,Yes,10.0,5.0,5.0,20.0,0.0
+2021-1218,Yes,Yes,Less than 10% of my time,Less than 10% of my time,Yes,40%,They are about the same,No,,5.0,5.0,40.0,0.0
+2021-1219,Yes,No,,,Unsure,,They are about the same,No,,,,,
+2021-1220,Yes,Yes,20%,50% - About half of my time,Yes,60%,They are about the same,Yes,25.0,20.0,50.0,60.0,30.0
+2021-1221,Yes,Yes,Less than 10% of my time,50% - About half of my time,Yes,100% - All of my time,They are about the same,No,,5.0,50.0,100.0,45.0
+2021-1222,No,No,,,No,,They are about the same,No,,,,,
+2021-1223,Yes,No,,,No,,They are about the same,No,,,,,
+2021-1224,Yes,No,,,No,,They are about the same,No,,,,,
+2021-1225,No,No,,,Unsure,,They are about the same,Yes,5.0,,,,
+2021-1226,No,No,,,No,,They are about the same,No,,,,,
+2021-1227,Yes,Yes,20%,60%,Yes,30%,Senior leadership,Yes,20.0,20.0,60.0,30.0,40.0
+2021-1228,Yes,Yes,Less than 10% of my time,10%,Yes,80%,They are about the same,No,,5.0,10.0,80.0,5.0
+2021-1229,Yes,Yes,20%,20%,Yes,20%,They are about the same,No,,20.0,20.0,20.0,0.0
+2021-1230,Yes,Yes,Less than 10% of my time,Less than 10% of my time,Yes,100% - All of my time,My direct manger(s),Yes,20.0,5.0,5.0,100.0,0.0
+2021-1231,Yes,No,,,Unsure,,My direct manger(s),No,,,,,
+2021-1232,Yes,Yes,50% - About half of my time,80%,Yes,50% - About half of my time,They are about the same,No,,50.0,80.0,50.0,30.0
+2021-1233,Yes,No,,,No,,Senior leadership,No,,,,,
+2021-1234,Yes,Yes,Less than 10% of my time,Less than 10% of my time,No,,They are about the same,No,,5.0,5.0,,0.0
+2021-1235,Yes,No,,,Yes,Less than 10% of my time,They are about the same,No,,,,5.0,
+2021-1236,Yes,Yes,Less than 10% of my time,40%,No,,They are about the same,No,,5.0,40.0,,35.0
+2021-1237,No,No,,,Yes,100% - All of my time,They are about the same,Yes,10.0,,,100.0,
+2021-1238,Yes,No,,,Yes,Less than 10% of my time,They are about the same,No,,,,5.0,
+2021-1239,Yes,Yes,50% - About half of my time,40%,No,,Senior leadership,Yes,56.00000000000001,50.0,40.0,,-10.0
+2021-1240,No,No,,,Unsure,,My direct manger(s),No,,,,,
+2021-1241,No,No,,,No,,They are about the same,No,,,,,
+2021-1242,No,No,,,No,,They are about the same,No,,,,,
+2021-1243,Yes,Yes,20%,Less than 10% of my time,Yes,20%,They are about the same,No,,20.0,5.0,20.0,-15.0
+2021-1244,Yes,Yes,10%,Less than 10% of my time,No,,They are about the same,No,,10.0,5.0,,-5.0
+2021-1245,Yes,Yes,20%,20%,Yes,40%,My direct manger(s),No,,20.0,20.0,40.0,0.0
+2021-1246,Yes,No,,,No,,Senior leadership,No,,,,,
+2021-1247,No,No,,,Unsure,,They are about the same,No,,,,,
+2021-1248,Yes,No,,,Yes,80%,They are about the same,No,,,,80.0,
+2021-1249,Yes,No,,,No,,They are about the same,Yes,5.0,,,,
+2021-1250,Yes,No,,,Yes,30%,Senior leadership,Yes,5.0,,,30.0,
+2021-1251,No,No,,,Yes,100% - All of my time,They are about the same,Yes,25.0,,,100.0,
+2021-1252,Yes,Yes,Less than 10% of my time,20%,Yes,80%,My direct manger(s),No,,5.0,20.0,80.0,15.0
+2021-1253,Yes,No,,,Unsure,,Senior leadership,No,,,,,
+2021-1254,Yes,No,,,Yes,100% - All of my time,Senior leadership,No,,,,100.0,
+2021-1255,No,No,,,Unsure,,They are about the same,No,,,,,
+2021-1256,Yes,Yes,50% - About half of my time,100% - All of my time,Yes,50% - About half of my time,They are about the same,No,,50.0,100.0,50.0,50.0
+2021-1257,No,No,,,Unsure,,Senior leadership,No,,,,,
+2021-1258,No,No,,,Yes,60%,My direct manger(s),No,,,,60.0,
+2021-1259,Yes,No,,,Yes,Less than 10% of my time,They are about the same,No,,,,5.0,
+2021-1260,No,No,,,No,,They are about the same,No,,,,,
+2021-1261,Yes,Yes,30%,Less than 10% of my time,Yes,100% - All of my time,They are about the same,No,,30.0,5.0,100.0,-25.0
+2021-1262,Yes,No,,,Yes,60%,They are about the same,No,,,,60.0,
+2021-1263,No,No,,,No,,They are about the same,No,,,,,
+2021-1264,No,Yes,50% - About half of my time,50% - About half of my time,No,,They are about the same,No,,50.0,50.0,,0.0
+2021-1265,No,Yes,Less than 10% of my time,Less than 10% of my time,Unsure,,They are about the same,No,,5.0,5.0,,0.0
+2021-1266,Yes,No,,,Yes,40%,Senior leadership,Yes,50.0,,,40.0,
+2021-1267,Yes,Yes,Less than 10% of my time,80%,No,,They are about the same,No,,5.0,80.0,,75.0
+2021-1268,Yes,Yes,10%,Less than 10% of my time,No,,They are about the same,Yes,3.0,10.0,5.0,,-5.0
+2021-1269,Yes,No,,,No,,They are about the same,Yes,20.0,,,,
+2021-1270,Yes,No,,,Unsure,,They are about the same,Yes,5.0,,,,
+2021-1271,No,No,,,No,,They are about the same,No,,,,,
+2021-1272,No,No,,,No,,They are about the same,No,,,,,
+2021-1273,Yes,Yes,30%,50% - About half of my time,Yes,30%,My direct manger(s),No,,30.0,50.0,30.0,20.0
+2021-1274,Yes,No,,,Yes,60%,They are about the same,No,,,,60.0,
+2021-1275,No,Yes,Less than 10% of my time,Less than 10% of my time,No,,They are about the same,No,,5.0,5.0,,0.0
+2021-1276,Yes,Yes,Less than 10% of my time,80%,Unsure,,They are about the same,Yes,10.0,5.0,80.0,,75.0
+2021-1277,No,Yes,40%,40%,No,,They are about the same,No,,40.0,40.0,,0.0
+2021-1278,No,No,,,Unsure,,They are about the same,Yes,5.0,,,,
+2021-1279,Yes,Yes,20%,60%,Yes,60%,My direct manger(s),No,,20.0,60.0,60.0,40.0
+2021-1280,Yes,Yes,50% - About half of my time,50% - About half of my time,Yes,100% - All of my time,My direct manger(s),Yes,5.0,50.0,50.0,100.0,0.0
+2021-1281,Yes,Yes,20%,20%,Yes,20%,They are about the same,Yes,20.0,20.0,20.0,20.0,0.0
+2021-1282,No,Yes,20%,20%,Unsure,,My direct manger(s),No,,20.0,20.0,,0.0
+2021-1283,Yes,Yes,90%,90%,Yes,20%,They are about the same,No,,90.0,90.0,20.0,0.0
+2021-1284,Yes,Yes,50% - About half of my time,50% - About half of my time,Yes,60%,My direct manger(s),Yes,60.0,50.0,50.0,60.0,0.0
+2021-1285,Yes,Yes,50% - About half of my time,40%,Yes,50% - About half of my time,My direct manger(s),Yes,60.0,50.0,40.0,50.0,-10.0
+2021-1286,No,No,,,No,,They are about the same,Yes,5.0,,,,
+2021-1287,No,No,,,Yes,10%,They are about the same,No,,,,10.0,
+2021-1288,No,No,,,No,,My direct manger(s),No,,,,,
+2021-1289,Yes,Yes,50% - About half of my time,50% - About half of my time,Yes,50% - About half of my time,They are about the same,No,,50.0,50.0,50.0,0.0
+2021-1290,No,No,,,Yes,100% - All of my time,They are about the same,No,,,,100.0,
+2021-1291,No,Yes,Less than 10% of my time,Less than 10% of my time,Unsure,,Senior leadership,No,,5.0,5.0,,0.0
+2021-1292,Yes,Yes,Less than 10% of my time,Less than 10% of my time,No,,They are about the same,No,,5.0,5.0,,0.0
+2021-1293,Yes,No,,,No,,They are about the same,Yes,5.0,,,,
+2021-1294,No,No,,,No,,They are about the same,No,,,,,
+2021-1295,Yes,No,,,No,,My direct manger(s),Yes,1.0,,,,
+2021-1296,No,No,,,No,,They are about the same,No,,,,,
+2021-1297,Yes,Yes,Less than 10% of my time,Less than 10% of my time,No,,They are about the same,No,,5.0,5.0,,0.0
+2021-1298,Yes,Yes,40%,Less than 10% of my time,Yes,100% - All of my time,They are about the same,No,,40.0,5.0,100.0,-35.0
+2021-1299,Yes,Yes,Less than 10% of my time,Less than 10% of my time,No,,They are about the same,No,,5.0,5.0,,0.0
+2021-1300,Yes,Yes,Less than 10% of my time,100% - All of my time,Yes,100% - All of my time,My direct manger(s),No,,5.0,100.0,100.0,95.0
+2021-1301,No,No,,,No,,They are about the same,No,,,,,
+2021-1302,Yes,Yes,100% - All of my time,100% - All of my time,Yes,100% - All of my time,My direct manger(s),Yes,99.0,100.0,100.0,100.0,0.0
+2021-1303,Yes,Yes,30%,50% - About half of my time,Yes,30%,My direct manger(s),Yes,75.0,30.0,50.0,30.0,20.0
+2021-1304,No,Yes,10%,Less than 10% of my time,No,,They are about the same,No,,10.0,5.0,,-5.0
+2021-1305,Yes,Yes,10%,Less than 10% of my time,Unsure,,They are about the same,No,,10.0,5.0,,-5.0
+2021-1306,Yes,No,,,No,,They are about the same,No,,,,,
+2021-1307,Yes,Yes,20%,100% - All of my time,No,,They are about the same,Yes,20.0,20.0,100.0,,80.0
+2021-1308,No,Yes,60%,60%,No,,They are about the same,No,,60.0,60.0,,0.0
+2021-1309,Yes,No,,,Unsure,,My direct manger(s),No,,,,,
+2021-1310,Yes,Yes,80%,80%,Yes,80%,They are about the same,No,,80.0,80.0,80.0,0.0
+2021-1311,Yes,No,,,No,,They are about the same,No,,,,,
+2021-1312,No,No,,,No,,They are about the same,No,,,,,
+2021-1313,Yes,No,,,Unsure,,My direct manger(s),No,,,,,
+2021-1314,Yes,No,,,Unsure,,They are about the same,No,,,,,
+2021-1315,No,Yes,10%,10%,No,,They are about the same,No,,10.0,10.0,,0.0
+2021-1316,Yes,Yes,80%,70%,Yes,30%,They are about the same,No,,80.0,70.0,30.0,-10.0
+2021-1317,Yes,No,,,Unsure,,They are about the same,Yes,2.0,,,,
+2021-1318,No,Yes,40%,40%,No,,Senior leadership,No,,40.0,40.0,,0.0
+2021-1319,Yes,No,,,Yes,60%,They are about the same,No,,,,60.0,
+2021-1320,Yes,Yes,30%,80%,Yes,100% - All of my time,They are about the same,Yes,5.0,30.0,80.0,100.0,50.0
+2021-1321,No,No,,,No,,They are about the same,No,,,,,
+2021-1322,Yes,No,,,No,,They are about the same,No,,,,,
+2021-1323,No,Yes,Less than 10% of my time,50% - About half of my time,Yes,50% - About half of my time,They are about the same,No,,5.0,50.0,50.0,45.0
+2021-1324,Yes,Yes,100% - All of my time,100% - All of my time,No,,They are about the same,No,,100.0,100.0,,0.0
+2021-1325,Yes,Yes,80%,50% - About half of my time,Yes,60%,My direct manger(s),No,,80.0,50.0,60.0,-30.0
+2021-1326,Yes,Yes,Less than 10% of my time,80%,No,,They are about the same,No,,5.0,80.0,,75.0
+2021-1327,Yes,Yes,10%,10%,Yes,40%,They are about the same,No,,10.0,10.0,40.0,0.0
+2021-1328,Yes,No,,,Yes,60%,Senior leadership,No,,,,60.0,
+2021-1329,Yes,Yes,100% - All of my time,100% - All of my time,Yes,100% - All of my time,My direct manger(s),Yes,45.0,100.0,100.0,100.0,0.0
+2021-1330,Yes,Yes,80%,90%,No,,They are about the same,No,,80.0,90.0,,10.0
+2021-1331,No,No,,,No,,They are about the same,No,,,,,
+2021-1332,No,Yes,30%,30%,Yes,50% - About half of my time,Senior leadership,No,,30.0,30.0,50.0,0.0
+2021-1333,Yes,No,,,No,,They are about the same,No,,,,,
+2021-1334,Yes,Yes,50% - About half of my time,Less than 10% of my time,Yes,60%,My direct manger(s),No,,50.0,5.0,60.0,-45.0
+2021-1335,Yes,Yes,20%,20%,Yes,50% - About half of my time,Senior leadership,No,,20.0,20.0,50.0,0.0
+2021-1336,Yes,Yes,20%,50% - About half of my time,Yes,50% - About half of my time,My direct manger(s),No,,20.0,50.0,50.0,30.0
+2021-1337,No,Yes,50% - About half of my time,50% - About half of my time,No,,They are about the same,No,,50.0,50.0,,0.0
+2021-1338,Yes,Yes,20%,20%,Yes,100% - All of my time,My direct manger(s),No,,20.0,20.0,100.0,0.0
+2021-1339,Yes,Yes,20%,20%,Yes,50% - About half of my time,They are about the same,Yes,5.0,20.0,20.0,50.0,0.0
+2021-1340,Yes,No,,,No,,My direct manger(s),No,,,,,
+2021-1341,Yes,No,,,No,,They are about the same,No,,,,,
+2021-1342,Yes,Yes,Less than 10% of my time,Less than 10% of my time,No,,My direct manger(s),No,,5.0,5.0,,0.0
+2021-1343,Yes,Yes,Less than 10% of my time,10%,Unsure,,They are about the same,No,,5.0,10.0,,5.0
+2021-1344,Yes,Yes,70%,50% - About half of my time,Yes,50% - About half of my time,My direct manger(s),No,,70.0,50.0,50.0,-20.0
+2021-1345,Yes,Yes,90%,50% - About half of my time,No,,They are about the same,No,,90.0,50.0,,-40.0
+2021-1346,Yes,No,,,Yes,Less than 10% of my time,They are about the same,No,,,,5.0,
+2021-1347,No,No,,,No,,Senior leadership,No,,,,,
+2021-1348,Yes,Yes,50% - About half of my time,50% - About half of my time,No,,They are about the same,No,,50.0,50.0,,0.0
+2021-1349,Yes,Yes,20%,20%,Yes,20%,Senior leadership,No,,20.0,20.0,20.0,0.0
+2021-1350,Yes,Yes,50% - About half of my time,40%,Yes,100% - All of my time,They are about the same,No,,50.0,40.0,100.0,-10.0
+2021-1351,Yes,Yes,20%,50% - About half of my time,Yes,40%,Senior leadership,Yes,5.0,20.0,50.0,40.0,30.0
+2021-1352,Yes,No,,,No,,They are about the same,No,,,,,
+2021-1353,Yes,Yes,60%,100% - All of my time,Yes,60%,My direct manger(s),No,,60.0,100.0,60.0,40.0
+2021-1354,Yes,Yes,Less than 10% of my time,10%,No,,They are about the same,No,,5.0,10.0,,5.0
+2021-1355,Yes,Yes,50% - About half of my time,100% - All of my time,Yes,100% - All of my time,They are about the same,Yes,24.0,50.0,100.0,100.0,50.0
+2021-1356,Yes,Yes,Less than 10% of my time,Less than 10% of my time,No,,They are about the same,Yes,5.0,5.0,5.0,,0.0
+2021-1357,Yes,No,,,Unsure,,They are about the same,No,,,,,
+2021-1358,Yes,No,,,No,,They are about the same,No,,,,,
+2021-1359,Yes,Yes,Less than 10% of my time,20%,Yes,100% - All of my time,They are about the same,No,,5.0,20.0,100.0,15.0
+2021-1360,No,No,,,No,,They are about the same,Yes,10.0,,,,
+2021-1361,Yes,Yes,20%,40%,Yes,10%,My direct manger(s),No,,20.0,40.0,10.0,20.0
+2021-1362,No,Yes,50% - About half of my time,50% - About half of my time,No,,They are about the same,No,,50.0,50.0,,0.0
+2021-1363,Yes,Yes,20%,40%,No,,They are about the same,No,,20.0,40.0,,20.0
+2021-1364,Yes,Yes,10%,Less than 10% of my time,Yes,80%,They are about the same,No,,10.0,5.0,80.0,-5.0
+2021-1365,No,No,,,No,,They are about the same,No,,,,,
+2021-1366,No,Yes,100% - All of my time,100% - All of my time,Unsure,,They are about the same,Yes,5.0,100.0,100.0,,0.0
+2021-1367,No,Yes,Less than 10% of my time,50% - About half of my time,No,,My direct manger(s),No,,5.0,50.0,,45.0
+2021-1368,Yes,Yes,40%,40%,No,,My direct manger(s),Yes,10.0,40.0,40.0,,0.0
+2021-1369,Yes,Yes,100% - All of my time,70%,No,,They are about the same,No,,100.0,70.0,,-30.0
+2021-1370,Yes,Yes,20%,30%,Yes,30%,Senior leadership,Yes,10.0,20.0,30.0,30.0,10.0
+2021-1371,Yes,Yes,Less than 10% of my time,20%,Yes,20%,They are about the same,No,,5.0,20.0,20.0,15.0
+2021-1372,Yes,Yes,Less than 10% of my time,Less than 10% of my time,Yes,60%,They are about the same,No,,5.0,5.0,60.0,0.0
+2021-1373,Yes,Yes,60%,50% - About half of my time,Yes,50% - About half of my time,They are about the same,Yes,5.0,60.0,50.0,50.0,-10.0
+2021-1374,No,No,,,Unsure,,They are about the same,No,,,,,
+2021-1375,No,No,,,No,,They are about the same,No,,,,,
+2021-1376,Yes,Yes,10%,Less than 10% of my time,No,,My direct manger(s),No,,10.0,5.0,,-5.0
+2021-1377,Yes,Yes,50% - About half of my time,50% - About half of my time,Unsure,,My direct manger(s),No,,50.0,50.0,,0.0
+2021-1378,Yes,Yes,50% - About half of my time,50% - About half of my time,Yes,50% - About half of my time,Senior leadership,Yes,40.0,50.0,50.0,50.0,0.0
+2021-1379,Yes,No,,,No,,My direct manger(s),Yes,12.0,,,,
+2021-1380,Yes,No,,,Yes,30%,My direct manger(s),Yes,10.0,,,30.0,
+2021-1381,No,No,,,No,,They are about the same,No,,,,,
+2021-1382,Yes,Yes,10%,50% - About half of my time,Unsure,,They are about the same,No,,10.0,50.0,,40.0
+2021-1383,No,No,,,Yes,60%,They are about the same,No,,,,60.0,
+2021-1384,Yes,No,,,Unsure,,They are about the same,No,,,,,
+2021-1385,Yes,Yes,30%,100% - All of my time,Yes,100% - All of my time,My direct manger(s),Yes,15.0,30.0,100.0,100.0,70.0
+2021-1386,Yes,Yes,20%,20%,Unsure,,Senior leadership,No,,20.0,20.0,,0.0
+2021-1387,No,No,,,No,,My direct manger(s),No,,,,,
+2021-1388,No,No,,,No,,They are about the same,No,,,,,
+2021-1389,No,No,,,Yes,Less than 10% of my time,Senior leadership,No,,,,5.0,
+2021-1390,Yes,Yes,20%,40%,Unsure,,They are about the same,No,,20.0,40.0,,20.0
+2021-1391,No,Yes,60%,80%,Unsure,,They are about the same,No,,60.0,80.0,,20.0
+2021-1392,Yes,Yes,80%,80%,No,,They are about the same,No,,80.0,80.0,,0.0
+2021-1393,Yes,Yes,Less than 10% of my time,10%,Yes,Less than 10% of my time,They are about the same,No,,5.0,10.0,5.0,5.0
+2021-1394,Yes,No,,,No,,They are about the same,No,,,,,
+2021-1395,Yes,No,,,No,,They are about the same,No,,,,,
+2021-1396,No,No,,,Yes,20%,They are about the same,No,,,,20.0,
+2021-1397,No,No,,,No,,They are about the same,No,,,,,
+2021-1398,Yes,Yes,60%,60%,Yes,60%,My direct manger(s),No,,60.0,60.0,60.0,0.0
+2021-1399,Yes,No,,,Yes,100% - All of my time,They are about the same,No,,,,100.0,
+2021-1400,Yes,Yes,Less than 10% of my time,100% - All of my time,No,,They are about the same,No,,5.0,100.0,,95.0
+2021-1401,No,No,,,Yes,50% - About half of my time,They are about the same,No,,,,50.0,
+2021-1402,No,No,,,No,,Senior leadership,No,,,,,
+2021-1403,Yes,Yes,10%,100% - All of my time,Unsure,,My direct manger(s),No,,10.0,100.0,,90.0
+2021-1404,Yes,Yes,20%,20%,No,,They are about the same,No,,20.0,20.0,,0.0
+2021-1405,Yes,No,,,Unsure,,Senior leadership,No,,,,,
+2021-1406,Yes,Yes,60%,60%,Yes,60%,Senior leadership,No,,60.0,60.0,60.0,0.0
+2021-1407,Yes,No,,,Yes,50% - About half of my time,My direct manger(s),No,,,,50.0,
+2021-1408,Yes,Yes,10%,20%,Unsure,,They are about the same,No,,10.0,20.0,,10.0
+2021-1409,No,No,,,No,,My direct manger(s),No,,,,,
+2021-1410,Yes,No,,,No,,My direct manger(s),Yes,5.0,,,,
+2021-1411,Yes,Yes,10%,40%,Yes,70%,They are about the same,No,,10.0,40.0,70.0,30.0
+2021-1412,Yes,Yes,Less than 10% of my time,Less than 10% of my time,No,,They are about the same,Yes,10.0,5.0,5.0,,0.0
+2021-1413,No,No,,,Yes,100% - All of my time,They are about the same,Yes,8.0,,,100.0,
+2021-1414,Yes,Yes,40%,40%,No,,They are about the same,No,,40.0,40.0,,0.0
+2021-1415,No,No,,,Unsure,,They are about the same,No,,,,,
+2021-1416,Yes,No,,,No,,They are about the same,No,,,,,
+2021-1417,Yes,Yes,Less than 10% of my time,Less than 10% of my time,Unsure,,My direct manger(s),Yes,10.0,5.0,5.0,,0.0
+2021-1418,No,Yes,Less than 10% of my time,Less than 10% of my time,No,,They are about the same,No,,5.0,5.0,,0.0
+2021-1419,No,No,,,No,,My direct manger(s),No,,,,,
+2021-1420,Yes,No,,,No,,They are about the same,No,,,,,
+2021-1421,Yes,No,,,Yes,20%,They are about the same,Yes,20.0,,,20.0,
+2021-1422,Yes,Yes,50% - About half of my time,50% - About half of my time,Yes,60%,They are about the same,No,,50.0,50.0,60.0,0.0
+2021-1423,Yes,No,,,No,,They are about the same,No,,,,,
+2021-1424,Yes,Yes,20%,Less than 10% of my time,Yes,20%,They are about the same,No,,20.0,5.0,20.0,-15.0
+2021-1425,Yes,No,,,Yes,100% - All of my time,They are about the same,No,,,,100.0,
+2021-1426,Yes,No,,,No,,They are about the same,Yes,5.0,,,,
+2021-1427,Yes,Yes,10%,Less than 10% of my time,Yes,50% - About half of my time,They are about the same,No,,10.0,5.0,50.0,-5.0
+2021-1428,Yes,No,,,No,,They are about the same,No,,,,,
+2021-1429,Yes,No,,,No,,They are about the same,No,,,,,
+2021-1430,No,No,,,Yes,100% - All of my time,They are about the same,No,,,,100.0,
+2021-1431,Yes,Yes,30%,50% - About half of my time,Yes,30%,Senior leadership,Yes,10.0,30.0,50.0,30.0,20.0
+2021-1432,Yes,No,,,Yes,30%,My direct manger(s),No,,,,30.0,
+2021-1433,Yes,Yes,40%,50% - About half of my time,Yes,40%,My direct manger(s),Yes,10.0,40.0,50.0,40.0,10.0
+2021-1434,Yes,No,,,Yes,60%,My direct manger(s),No,,,,60.0,
+2021-1435,No,Yes,Less than 10% of my time,Less than 10% of my time,Yes,80%,They are about the same,No,,5.0,5.0,80.0,0.0
+2021-1436,Yes,Yes,10%,Less than 10% of my time,No,,They are about the same,No,,10.0,5.0,,-5.0
+2021-1437,No,No,,,No,,They are about the same,No,,,,,
+2021-1438,Yes,Yes,100% - All of my time,100% - All of my time,Yes,100% - All of my time,They are about the same,Yes,2.0,100.0,100.0,100.0,0.0
+2021-1439,Yes,Yes,80%,70%,No,,They are about the same,No,,80.0,70.0,,-10.0
+2021-1440,Yes,No,,,Yes,40%,They are about the same,Yes,5.0,,,40.0,
+2021-1441,Yes,No,,,Yes,100% - All of my time,They are about the same,No,,,,100.0,
+2021-1442,Yes,Yes,40%,100% - All of my time,Yes,60%,My direct manger(s),Yes,1.0,40.0,100.0,60.0,60.0
+2021-1443,Yes,Yes,Less than 10% of my time,50% - About half of my time,No,,They are about the same,No,,5.0,50.0,,45.0
+2021-1444,Yes,Yes,Less than 10% of my time,50% - About half of my time,No,,They are about the same,Yes,10.0,5.0,50.0,,45.0
+2021-1445,Yes,Yes,70%,70%,Unsure,,They are about the same,No,,70.0,70.0,,0.0
+2021-1446,Yes,Yes,20%,Less than 10% of my time,Yes,70%,My direct manger(s),No,,20.0,5.0,70.0,-15.0
+2021-1447,Yes,Yes,20%,10%,Yes,50% - About half of my time,They are about the same,Yes,5.0,20.0,10.0,50.0,-10.0
+2021-1448,No,No,,,No,,They are about the same,No,,,,,
+2021-1449,Yes,Yes,10%,40%,No,,My direct manger(s),Yes,10.0,10.0,40.0,,30.0
+2021-1450,Yes,Yes,50% - About half of my time,50% - About half of my time,Yes,50% - About half of my time,My direct manger(s),Yes,50.0,50.0,50.0,50.0,0.0
+2021-1451,Yes,No,,,Unsure,,They are about the same,No,,,,,
+2021-1452,No,No,,,No,,They are about the same,No,,,,,
+2021-1453,Yes,Yes,50% - About half of my time,50% - About half of my time,Yes,50% - About half of my time,They are about the same,No,,50.0,50.0,50.0,0.0
+2021-1454,Yes,No,,,Yes,10%,Senior leadership,No,,,,10.0,
+2021-1455,Yes,Yes,50% - About half of my time,60%,No,,They are about the same,Yes,20.0,50.0,60.0,,10.0
+2021-1456,Yes,Yes,20%,50% - About half of my time,No,,They are about the same,No,,20.0,50.0,,30.0
+2021-1457,No,No,,,No,,They are about the same,No,,,,,
+2021-1458,Yes,Yes,30%,50% - About half of my time,Yes,40%,Senior leadership,No,,30.0,50.0,40.0,20.0
+2021-1459,Yes,Yes,100% - All of my time,100% - All of my time,No,,Senior leadership,No,,100.0,100.0,,0.0
+2021-1460,No,Yes,40%,50% - About half of my time,Yes,60%,They are about the same,Yes,15.0,40.0,50.0,60.0,10.0
+2021-1461,Yes,Yes,20%,20%,Yes,30%,My direct manger(s),Yes,10.0,20.0,20.0,30.0,0.0
+2021-1462,Yes,Yes,Less than 10% of my time,Less than 10% of my time,Yes,80%,They are about the same,No,,5.0,5.0,80.0,0.0
+2021-1463,Yes,Yes,30%,10%,Unsure,,My direct manger(s),No,,30.0,10.0,,-20.0
+2021-1464,No,Yes,20%,20%,No,,They are about the same,No,,20.0,20.0,,0.0
+2021-1465,Yes,No,,,No,,They are about the same,No,,,,,
+2021-1466,No,No,,,Yes,20%,My direct manger(s),No,,,,20.0,
+2021-1467,Yes,Yes,Less than 10% of my time,20%,No,,My direct manger(s),No,,5.0,20.0,,15.0
+2021-1468,Yes,No,,,No,,They are about the same,No,,,,,
+2021-1469,No,No,,,No,,They are about the same,No,,,,,
+2021-1470,Yes,Yes,Less than 10% of my time,Less than 10% of my time,Unsure,,Senior leadership,Yes,3.0,5.0,5.0,,0.0
+2021-1471,Yes,No,,,Unsure,,They are about the same,No,,,,,
+2021-1472,Yes,No,,,Unsure,,They are about the same,Yes,50.0,,,,
+2021-1473,No,Yes,20%,100% - All of my time,No,,They are about the same,No,,20.0,100.0,,80.0
+2021-1474,Yes,Yes,30%,20%,No,,My direct manger(s),Yes,5.0,30.0,20.0,,-10.0
+2021-1475,Yes,No,,,Yes,80%,My direct manger(s),No,,,,80.0,
+2021-1476,Yes,Yes,20%,20%,No,,They are about the same,No,,20.0,20.0,,0.0
+2021-1477,No,No,,,No,,They are about the same,No,,,,,
+2021-1478,Yes,Yes,30%,20%,Yes,20%,My direct manger(s),Yes,50.0,30.0,20.0,20.0,-10.0
+2021-1479,Yes,Yes,20%,20%,Unsure,,They are about the same,No,,20.0,20.0,,0.0
+2021-1480,No,Yes,Less than 10% of my time,30%,No,,They are about the same,Yes,10.0,5.0,30.0,,25.0
+2021-1481,Yes,No,,,Yes,40%,They are about the same,No,,,,40.0,
+2021-1482,Yes,Yes,10%,10%,Yes,20%,Senior leadership,Yes,5.0,10.0,10.0,20.0,0.0
+2021-1483,Yes,Yes,40%,50% - About half of my time,Yes,30%,Senior leadership,Yes,10.0,40.0,50.0,30.0,10.0
+2021-1484,Yes,Yes,30%,30%,Yes,50% - About half of my time,My direct manger(s),No,,30.0,30.0,50.0,0.0
+2021-1485,Yes,Yes,20%,100% - All of my time,Yes,40%,Senior leadership,No,,20.0,100.0,40.0,80.0
+2021-1486,Yes,Yes,Less than 10% of my time,100% - All of my time,Unsure,,They are about the same,Yes,1.0,5.0,100.0,,95.0
+2021-1487,Yes,Yes,50% - About half of my time,50% - About half of my time,Yes,60%,My direct manger(s),No,,50.0,50.0,60.0,0.0
+2021-1488,Yes,No,,,Unsure,,They are about the same,No,,,,,
+2021-1489,Yes,Yes,Less than 10% of my time,Less than 10% of my time,No,,They are about the same,No,,5.0,5.0,,0.0
+2021-1490,No,No,,,No,,They are about the same,No,,,,,
+2021-1491,Yes,No,,,Yes,20%,They are about the same,No,,,,20.0,
+2021-1492,Yes,No,,,No,,Senior leadership,No,,,,,
+2021-1493,Yes,Yes,80%,80%,Yes,80%,My direct manger(s),Yes,67.0,80.0,80.0,80.0,0.0
+2021-1494,No,No,,,No,,They are about the same,No,,,,,
+2021-1495,Yes,No,,,Yes,30%,They are about the same,No,,,,30.0,
+2021-1496,Yes,No,,,Yes,80%,Senior leadership,Yes,20.0,,,80.0,
+2021-1497,Yes,Yes,10%,Less than 10% of my time,No,,They are about the same,Yes,5.0,10.0,5.0,,-5.0
+2021-1498,No,No,,,No,,My direct manger(s),No,,,,,
+2021-1499,Yes,Yes,30%,Less than 10% of my time,No,,They are about the same,No,,30.0,5.0,,-25.0
+2021-1500,Yes,Yes,50% - About half of my time,50% - About half of my time,Yes,50% - About half of my time,They are about the same,No,,50.0,50.0,50.0,0.0
+2021-1501,Yes,Yes,40%,100% - All of my time,Yes,100% - All of my time,My direct manger(s),No,,40.0,100.0,100.0,60.0
+2021-1502,Yes,No,,,Unsure,,They are about the same,Yes,5.0,,,,
+2021-1503,No,No,,,No,,They are about the same,No,,,,,
+2021-1504,Yes,No,,,No,,Senior leadership,No,,,,,
+2021-1505,Yes,Yes,40%,50% - About half of my time,Unsure,,They are about the same,No,,40.0,50.0,,10.0
+2021-1506,Yes,Yes,20%,20%,Yes,20%,My direct manger(s),Yes,10.0,20.0,20.0,20.0,0.0
+2021-1507,Yes,No,,,Yes,80%,They are about the same,No,,,,80.0,
+2021-1508,Yes,Yes,30%,30%,Yes,80%,My direct manger(s),Yes,16.0,30.0,30.0,80.0,0.0
+2021-1509,Yes,No,,,No,,They are about the same,No,,,,,
+2021-1510,No,No,,,Yes,100% - All of my time,They are about the same,Yes,2.0,,,100.0,
+2021-1511,No,Yes,Less than 10% of my time,Less than 10% of my time,No,,They are about the same,No,,5.0,5.0,,0.0
+2021-1512,No,Yes,20%,20%,No,,My direct manger(s),Yes,10.0,20.0,20.0,,0.0
